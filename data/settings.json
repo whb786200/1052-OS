@@ -1,0 +1,25 @@
+{
+  "llm": {
+    "baseUrl": "",
+    "modelId": "",
+    "apiKey": ""
+  },
+  "imageGeneration": {
+    "baseUrl": "",
+    "modelId": "gpt-image-1",
+    "apiKey": "",
+    "size": "auto",
+    "quality": "auto",
+    "background": "auto",
+    "outputFormat": "png",
+    "outputCompression": 80
+  },
+  "appearance": {
+    "theme": "dark"
+  },
+  "agent": {
+    "streaming": true,
+    "userPrompt": "",
+    "fullAccess": false
+  }
+}
