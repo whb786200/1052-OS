@@ -1,0 +1,11 @@
+{
+  "title": "17029 条评论里，真正的需求只有 781 条",
+  "digest": "从评论噪声中识别价格、采购、流程、服务和安全信号，再形成客户阶段、画像与研发机会。",
+  "author": "WHB",
+  "cover_image": "cover.png",
+  "outputs": {
+    "wechat": {
+      "html": "wechat.html"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "provider": "siliconflow",
+  "api_key": "sk-gzivpqfywdbcfkfhseneycfzrxutkhszzufijvvalxdqkufn",
+  "api_base": "https://api.siliconflow.cn/v1",
+  "model": "Pro/Qwen/Qwen2.5-VL-72B-Instruct",
+  "delete_after_extract": true,
+  "ocr_delay": 0.5,
+  "supported_extensions": [".jpg", ".jpeg", ".png", ".webp", ".bmp", ".gif"],
+  "categories": ["施工类", "风景类", "人物类", "动物类"],
+  "construction_keywords": ["塔吊", "安全帽", "工地", "脚手架", "混凝土", "钢筋", "模板", "施工", "建筑", "搅拌车", "挖掘机"]
+}

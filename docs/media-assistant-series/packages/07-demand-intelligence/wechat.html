@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>17029 条评论里，真正的需求只有 781 条</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;overflow-x:hidden;background:#f5f7f6;color:#1b2521;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.82}
+    main{box-sizing:border-box;max-width:760px;margin:0 auto;background:#fff;padding:28px 30px 48px}
+    .series{margin:0 0 18px;color:#087f4f;font-size:13px;font-weight:700}
+    .cover{display:block;width:100%;height:auto;margin:0 0 28px;border-radius:6px}
+    h1{margin:0 0 24px;font-size:30px;line-height:1.35;color:#102019}
+    h2{margin:38px 0 14px;padding-left:12px;border-left:4px solid #00a968;font-size:22px;line-height:1.45;color:#102019}
+    p{margin:14px 0;font-size:16px}
+    strong{color:#087f4f}
+    blockquote{margin:28px 0 0;padding:16px 18px;border-left:3px solid #00a968;background:#f1f8f4;color:#4a5e54;font-size:14px}
+    blockquote p{margin:0;font-size:14px}
+    table{display:block;width:100%;max-width:100%;overflow-x:auto;margin:20px 0;border-collapse:collapse;font-size:14px}
+    th,td{padding:10px 11px;border:1px solid #d8e3dd;text-align:left;vertical-align:top}
+    th{background:#edf7f1;color:#0c633f;font-weight:700}
+    code{padding:2px 5px;border-radius:3px;background:#edf2ef;color:#0b6841;font-family:Consolas,monospace;font-size:.92em}
+    pre{overflow:auto;margin:18px 0;padding:14px 16px;background:#0d1813;color:#d7efe3;border-radius:6px}
+    pre code{padding:0;background:transparent;color:inherit}
+    hr{border:0;border-top:1px solid #dce5e0;margin:32px 0}
+    @media(max-width:640px){main{padding:20px 18px 36px}h1{font-size:26px}h2{font-size:20px}table{font-size:12px}th,td{padding:8px}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="series">媒讯助手 · WHB 蜘蛛王媒体雷达系列</div>
+    <img class="cover" src="cover.png" alt="17029 条评论里，真正的需求只有 781 条">
+    <h1>17029 条评论里，真正的需求只有 781 条</h1>
+<p>评论很多。</p>
+<p>需求很少。</p>
+<p>最终样本是 17,029 条，有效需求证据是 781 条，约占 5%。剩下的大部分是围观、情绪、寒暄、无关信息或无法支持产品判断的表达。</p>
+<p>如果把所有评论都当需求，系统会被热闹带偏。</p>
+<h2>先判断用户有没有在解决问题</h2>
+<p>媒讯助手使用可解释规则给评论打分。</p>
+<p>它会寻找几类信号：明确诉求、问题句、购买动作、价格与预算、功能对象、流程障碍、质量失败、服务交付和安全顾虑。</p>
+<p>例如：“预算 20 万推荐一下”同时包含预算、推荐和评估意图。</p>
+<p>“支持一下”只有态度，没有需求对象。</p>
+<table>
+<thead>
+<tr>
+<th>评论</th>
+<th>是否进入需求分析</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>预算 20 万推荐一下</td>
+<td>是</td>
+<td>价格、评估、明确诉求</td>
+</tr>
+<tr>
+<td>发个详细单子给我</td>
+<td>是</td>
+<td>交付、购买、提问</td>
+</tr>
+<tr>
+<td>刚开始装，家具家电预算 30 万</td>
+<td>是</td>
+<td>场景、预算、阶段</td>
+</tr>
+<tr>
+<td>说得好</td>
+<td>否</td>
+<td>缺少问题和行动</td>
+</tr>
+<tr>
+<td>哈哈</td>
+<td>否</td>
+<td>无需求信息</td>
+</tr>
+</tbody></table>
+<p>规则模型的好处是能解释。</p>
+<p>每条入选证据都能回答：为什么算、算成什么、分数从哪里来。</p>
+<h2>七类需求排出了顺序</h2>
+<p>最终需求分布如下：</p>
+<table>
+<thead>
+<tr>
+<th>需求类型</th>
+<th align="right">证据数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>价格敏感</td>
+<td align="right">252</td>
+</tr>
+<tr>
+<td>采购意向</td>
+<td align="right">210</td>
+</tr>
+<tr>
+<td>流程效率</td>
+<td align="right">109</td>
+</tr>
+<tr>
+<td>服务交付</td>
+<td align="right">79</td>
+</tr>
+<tr>
+<td>功能需求</td>
+<td align="right">32</td>
+</tr>
+<tr>
+<td>质量稳定</td>
+<td align="right">32</td>
+</tr>
+<tr>
+<td>安全信任</td>
+<td align="right">23</td>
+</tr>
+</tbody></table>
+<p>“价格敏感”最高，不代表用户只想便宜。</p>
+<p>它说明产品必须讲清楚价格锚点、套餐层级和投入产出。用户需要知道花这笔钱能省多少人工、返工、采购或等待成本。</p>
+<h2>画像不是年龄和性别</h2>
+<p>这套系统更关心决策角色。</p>
+<p>最终画像信号里，企业采购 302 条，个人用户 65 条，产品研发 39 条，数据分析 20 条，管理者 18 条，运营人员 16 条，工程设计人员 12 条。</p>
+<p>这些标签来自评论内容，不是凭空补全人口属性。</p>
+<table>
+<thead>
+<tr>
+<th>画像</th>
+<th>系统要调整什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>企业采购</td>
+<td>对比表、权限、合同、部署和审计</td>
+</tr>
+<tr>
+<td>个人用户</td>
+<td>低门槛、价格透明、快速上手</td>
+</tr>
+<tr>
+<td>产品研发</td>
+<td>API、字段、数据质量和可扩展性</td>
+</tr>
+<tr>
+<td>管理者</td>
+<td>汇总指标、风险和决策依据</td>
+</tr>
+<tr>
+<td>运营人员</td>
+<td>批量处理、筛选、导出和复用</td>
+</tr>
+</tbody></table>
+<p>画像的用途不是给人贴标签。</p>
+<p>是决定产品应该先把哪一段体验做深。</p>
+<h2>急迫度和预算怎么判断</h2>
+<p>需求量看同类证据数量和跨平台重复程度。</p>
+<p>急迫度看“急需、马上、正在装、刚开始、准备买”等时间信号，也看客户阶段是认知、评估、购买还是留存。</p>
+<p>预算依据则更谨慎。只有出现明确金额、价格区间、报价、付费方式或采购成本，才算强预算信号。</p>
+<p>最终报告给出的主要画像是“预算明确、正在评估购买的用户或家庭消费决策者”。优先需求是价格敏感，需求量判断为高，但总体预算依据仍偏弱，需要访谈补充付费意愿。</p>
+<p>这个结论没有假装算法能替代销售访谈。</p>
+<p>算法负责从 17,029 条评论里找到值得访谈的人和问题。</p>
+<h2>从需求到研发</h2>
+<p>每类需求都会生成三样东西：研发切入点、验证问题、验收指标。</p>
+<p>例如流程效率方向，不是直接写“做自动化”。它会落成：优先打通导入、处理、导出、断点续跑和人工确认；验证用户最容易卡在哪一步；衡量单批时间、恢复耗时、点击次数和重复录入次数。</p>
+<p>这一步把评论分析变成了产品任务。</p>
+<p><strong>评论不是产品需求文档。评论是找到下一次验证问题的原料。</strong></p>
+<blockquote>
+<p>数据来源：2026-07-14 客户需求报告。调研与撰写：AI（Codex）。主导与审校：WHB。创作时间：2026-07-14，基于真实项目日志整理，未进行虚构访谈。</p>
+</blockquote>
+
+  </main>
+</body>
+</html>

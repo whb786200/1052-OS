@@ -1,0 +1,11 @@
+{
+  "title": "采集最难的不是下载，是断点和回复链",
+  "digest": "评论采集会卡住、登录会失效、二级回复会丢。真正能复用的系统必须记录断点并恢复证据链。",
+  "author": "WHB",
+  "cover_image": "cover.png",
+  "outputs": {
+    "wechat": {
+      "html": "wechat.html"
+    }
+  }
+}

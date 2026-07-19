@@ -1,0 +1,121 @@
+<svg width="1240" height="360" viewBox="0 0 1240 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">WHB 八爪鱼需求雷达 logo</title>
+  <desc id="desc">Horizontal WHB octopus logo for the media radar and customer demand cockpit.</desc>
+  <defs>
+    <linearGradient id="armGradient" x1="39" y1="122" x2="472" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34F2D6"/>
+      <stop offset="0.42" stop-color="#258AF6"/>
+      <stop offset="1" stop-color="#0A2A62"/>
+    </linearGradient>
+    <linearGradient id="headGradient" x1="151" y1="53" x2="364" y2="306" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#42F4D5"/>
+      <stop offset="0.48" stop-color="#207EF1"/>
+      <stop offset="1" stop-color="#102B68"/>
+    </linearGradient>
+    <linearGradient id="badgeGradient" x1="158" y1="160" x2="356" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E244B" stop-opacity="0.94"/>
+      <stop offset="0.52" stop-color="#071831" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#103D7E" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="nodeGradient" x1="53" y1="137" x2="459" y2="458" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE17A"/>
+      <stop offset="0.48" stop-color="#20E27B"/>
+      <stop offset="1" stop-color="#38E7D5"/>
+    </linearGradient>
+    <linearGradient id="wordGradient" x1="384" y1="91" x2="794" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7FFFE"/>
+      <stop offset="0.38" stop-color="#37EAD8"/>
+      <stop offset="0.72" stop-color="#7AF16B"/>
+      <stop offset="1" stop-color="#FFE17A"/>
+    </linearGradient>
+    <radialGradient id="headGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(190 107) rotate(41) scale(178 128)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="0.43" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="18" y="22" width="476" height="470" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#03152F" flood-opacity="0.34"/>
+    </filter>
+    <filter id="letterInset" x="151" y="169" width="211" height="92" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.35" flood-color="#00142E" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <g transform="translate(18 14) scale(0.64)">
+    <g opacity="0.56">
+      <path d="M82 162C128 88 190 52 256 52C322 52 384 88 430 162" stroke="#32EED5" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M58 223C112 119 181 67 256 67C331 67 400 119 454 223" stroke="#1FE17C" stroke-width="2.1" stroke-linecap="round" opacity="0.58"/>
+      <path d="M108 114L133 140M404 114L379 140M256 38V76" stroke="#A9FFF5" stroke-width="2.1" stroke-linecap="round" opacity="0.68"/>
+      <circle cx="256" cy="38" r="4" fill="#FFE17A"/>
+      <circle cx="108" cy="114" r="4" fill="#35E7D4"/>
+      <circle cx="404" cy="114" r="4" fill="#35E7D4"/>
+    </g>
+
+    <g filter="url(#softShadow)">
+      <g stroke="url(#armGradient)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M199 266C139 246 91 209 45 139"/>
+        <path d="M207 289C141 289 96 317 44 350"/>
+        <path d="M224 311C174 351 132 398 88 451"/>
+        <path d="M248 323C234 369 220 414 201 466"/>
+        <path d="M268 323C291 370 307 414 331 466"/>
+        <path d="M288 311C338 351 380 398 424 451"/>
+        <path d="M306 289C372 289 417 317 469 350"/>
+        <path d="M313 266C373 246 421 209 467 139"/>
+      </g>
+
+      <g fill="#EFFFFB" opacity="0.72">
+        <circle cx="132" cy="221" r="4.2"/>
+        <circle cx="110" cy="306" r="4.2"/>
+        <circle cx="166" cy="368" r="4.2"/>
+        <circle cx="226" cy="393" r="4.2"/>
+        <circle cx="292" cy="393" r="4.2"/>
+        <circle cx="346" cy="368" r="4.2"/>
+        <circle cx="402" cy="306" r="4.2"/>
+        <circle cx="380" cy="221" r="4.2"/>
+      </g>
+
+      <g fill="url(#nodeGradient)" stroke="#061831" stroke-width="7">
+        <circle cx="45" cy="139" r="17"/>
+        <circle cx="44" cy="350" r="17"/>
+        <circle cx="88" cy="451" r="17"/>
+        <circle cx="201" cy="466" r="17"/>
+        <circle cx="331" cy="466" r="17"/>
+        <circle cx="424" cy="451" r="17"/>
+        <circle cx="469" cy="350" r="17"/>
+        <circle cx="467" cy="139" r="17"/>
+      </g>
+
+      <path d="M256 58C337 58 397 119 397 197C397 254 360 291 312 307C290 314 222 314 200 307C152 291 115 254 115 197C115 119 175 58 256 58Z" fill="url(#headGradient)"/>
+      <path d="M256 58C337 58 397 119 397 197C397 254 360 291 312 307C290 314 222 314 200 307C152 291 115 254 115 197C115 119 175 58 256 58Z" fill="url(#headGlow)"/>
+      <path d="M137 205C166 233 206 248 256 248C306 248 346 233 375 205" stroke="#C9FFF7" stroke-width="4" stroke-linecap="round" opacity="0.25"/>
+
+      <circle cx="184" cy="139" r="8" fill="#F7FFFD" opacity="0.92"/>
+      <circle cx="328" cy="139" r="8" fill="#F7FFFD" opacity="0.92"/>
+      <path d="M207 101C230 91 282 91 305 101" stroke="#F6FFFC" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+
+      <path d="M158 180C158 169 167 160 178 160H334C345 160 354 169 354 180V240C354 252 345 261 334 261H178C167 261 158 252 158 240V180Z" fill="url(#badgeGradient)" stroke="#B7FFF6" stroke-opacity="0.38" stroke-width="2"/>
+      <path d="M176 176H336" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+      <text x="256" y="233" text-anchor="middle" fill="#F8FFFE" font-family="Arial Black, Segoe UI, Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="0" filter="url(#letterInset)">WHB</text>
+    </g>
+
+    <g opacity="0.86">
+      <circle cx="45" cy="139" r="4" fill="#FFFFFF"/>
+      <circle cx="469" cy="350" r="4" fill="#FFFFFF"/>
+      <circle cx="331" cy="466" r="4" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <g transform="translate(388 64)">
+    <text x="0" y="79" fill="url(#wordGradient)" font-family="Arial Black, Segoe UI, Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="0">WHB</text>
+    <text x="0" y="151" fill="#F3FFFC" font-family="Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="0">八爪鱼需求雷达</text>
+    <text x="3" y="202" fill="#91F6EA" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">MEDIA RADAR · COMMENT INSIGHTS · DEMAND COCKPIT</text>
+  </g>
+
+  <g opacity="0.74">
+    <path d="M390 306H1132" stroke="#226BEA" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 16"/>
+    <circle cx="416" cy="306" r="5" fill="#1FE17C"/>
+    <circle cx="628" cy="306" r="5" fill="#34F2D6"/>
+    <circle cx="862" cy="306" r="5" fill="#FFE17A"/>
+    <circle cx="1132" cy="306" r="5" fill="#1FE17C"/>
+  </g>
+</svg>

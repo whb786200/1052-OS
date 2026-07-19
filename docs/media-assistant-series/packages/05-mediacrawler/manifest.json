@@ -1,0 +1,11 @@
+{
+  "title": "MediaCrawler 接入四个平台的真实过程",
+  "digest": "从安装、登录、首样本到字段修复，记录微博、小红书、抖音、快手接入媒讯助手的完整路径。",
+  "author": "WHB",
+  "cover_image": "cover.png",
+  "outputs": {
+    "wechat": {
+      "html": "wechat.html"
+    }
+  }
+}

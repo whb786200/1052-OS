@@ -1,0 +1,20 @@
+# 敏感配置文件
+.env
+config.json
+secrets.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 日志
+publish_log.json
+publish_log.txt
+
+# 文章目录（本地内容，不上传）
+articles/
+
+# Windows
+Thumbs.db
+desktop.ini

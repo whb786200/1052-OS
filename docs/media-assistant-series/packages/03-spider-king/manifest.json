@@ -1,0 +1,11 @@
+{
+  "title": "说是八爪鱼，它最后长成了蜘蛛王",
+  "digest": "WHB 多平台雷达的视觉和架构演变：每条腿连接一个平台，每个节点代表一条可追踪采集线路。",
+  "author": "WHB",
+  "cover_image": "cover.png",
+  "outputs": {
+    "wechat": {
+      "html": "wechat.html"
+    }
+  }
+}

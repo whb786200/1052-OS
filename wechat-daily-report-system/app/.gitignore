@@ -1,0 +1,5 @@
+﻿config.json
+vault.json
+*.key
+*.bin
+output/

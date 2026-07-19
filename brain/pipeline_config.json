@@ -1,0 +1,496 @@
+{
+  "harvested_urls": {
+    "4c9b95473031": {
+      "url": "https://mp.weixin.qq.com/s/CU0Mx8VXQY9LXf3hZ3qKOA",
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\[202605172032].md",
+      "harvested_at": "2026-05-17T20:32:12.752968",
+      "distilled": true,
+      "char_count": 111,
+      "distilled_at": "2026-05-23T12:00:00",
+      "note": "SKIPPED - garbled content, no usable text"
+    },
+    "aPu59MxnKFF7": {
+      "url": "https://mp.weixin.qq.com/s/aPu59MxnKFF76CY5zNTj9w",
+      "title": "AI+中式养生短视频",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260516-每日AIGC-中式养生短视频.md",
+      "harvested_at": "2026-05-23T10:08:49.338181",
+      "distilled": true,
+      "distilled_at": "2026-05-23T12:00:00",
+      "char_count": 873,
+      "status": "enriched"
+    },
+    "20260516-01f": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-01fish-tech-radar.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-AI前": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-AI前沿短裤哥-Tailscale-DERP.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-AI生": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-AI生态星球-AiToEarn.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-AI趣": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-AI趣实验-awesome-design-md.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-Cc的": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-Cc的AI轻百科-WeWrite.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-Cod": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-Coding派-pm-skills.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-Git": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-GitHub精选-free-ride.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-一泽E": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-一泽Eze-Web-Access.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-产品经": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-产品经理用AI-llm-wiki-skill.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-何三笔": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-何三笔记-graphify知识图谱.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-凌小添": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-凌小添-PromptHub.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-拂晓A": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-拂晓AI-wechat-cli.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-摩的A": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-摩的AI-一人公司信息差.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-杨浦老": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-杨浦老苏-CODE-SERVER.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-极客L": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-极客Labs-AI短视频全家桶.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-每日A": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-每日AIGC-OiiOii+Seedance2.0.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-深思S": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-深思SenseAI-AI营销Agent.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-白羊武": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-白羊武士-KB2.0知识库.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-科研碎": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-科研碎片-GitHub-Skill项目整理.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-红鱼A": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-红鱼AI-social-auto-upload.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-绘度空": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-绘度空间-自媒体9开源项目.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-老章很": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-老章很忙-Karpathy知识管理.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-花叔-": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-花叔-Seedance2.0.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-论文狗": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-论文狗-2948份笔记复利.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-越玩越": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-越玩越无聊-公众号发布Skill.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-非碳基": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v3\\20260516-非碳基观察-工程行业SKILLS指南.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-AI揽": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v4\\20260516-AI揽阅-开源平替17万Star.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-V二君": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v4\\20260516-V二君-Obsidian-LLM-Wiki插件.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-尹浩伊": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v4\\20260516-尹浩伊-Basjoo-AI客服.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-徐小夕": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v4\\20260516-徐小夕-Jellyfish-AI短剧工业化.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260516-数字生": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\v4\\20260516-数字生命卡兹克-AIHOT热点监控.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260530-Git": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260530-GitHub-AwesomeAI代理2026全景.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260530-Kno": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260530-Knowmax-AI知识管理工具Top13.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260530-数字生": {
+      "title": "",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260530-数字生命卡兹克-AIHOT热点监控系统.md",
+      "distilled": true,
+      "distilled_at": "2026-05-30T12:50:40.812945",
+      "note": "from v3/v4/root subdir"
+    },
+    "20260606-Seedance2API": {
+      "title": "2026年AI视频生成完全指南",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260606-Seedance2API-AI视频生成完全指南2026.md",
+      "distilled": true,
+      "distilled_at": "2026-06-06T19:41:00",
+      "char_count": 2180
+    },
+    "20260606-NxCode": {
+      "title": "Obsidian AI第二大脑完整指南2026",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260606-NxCode-Obsidian-AI第二大脑完整指南2026.md",
+      "distilled": true,
+      "distilled_at": "2026-06-06T19:41:00",
+      "char_count": 3050
+    },
+    "20260606-xiaohuangyu": {
+      "title": "Obsidian + Claude Code AI第二大脑实战",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260606-xiaohuangyu-Obsidian-ClaudeCode-AI第二大脑实战.md",
+      "distilled": true,
+      "distilled_at": "2026-06-06T19:41:00",
+      "char_count": 1580
+    },
+    "20260606-cnblogs": {
+      "title": "2026提示词工程完全指南",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260606-cnblogs-2026提示词工程完全指南.md",
+      "distilled": true,
+      "distilled_at": "2026-06-06T19:41:00",
+      "char_count": 2680
+    },
+    "20260606-juejin": {
+      "title": "Obsidian + AI 打造第二大脑实战",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260606-juejin-Obsidian-AI打造第二大脑实战.md",
+      "distilled": true,
+      "distilled_at": "2026-06-06T19:41:00",
+      "char_count": 2720
+    },
+    "20260613-buaa26wujie": {
+      "title": "智源大会悟界大模型+FlagOS2.1",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-06-12/doc-iniceccp0196871.shtml",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260613-智源大会-悟界大模型与FlagOS2.1.md",
+      "harvested_at": "2026-06-13T09:51:00",
+      "distilled": true,
+      "distilled_at": "2026-06-13T11:56:00"
+    },
+    "20260613-aibotgo26brain": {
+      "title": "AI第二大脑构建指南2026",
+      "url": "https://aibotgo.net/blog/ai-second-brain-knowledge-2026/",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260613-AIBotGo-AI第二大脑构建指南2026.md",
+      "harvested_at": "2026-06-13T09:51:00",
+      "distilled": true,
+      "distilled_at": "2026-06-13T11:56:00"
+    },
+    "20260613-gcshuzi26": {
+      "title": "2026工程数智大会AI建筑黑科技",
+      "url": "https://news.qq.com/rain/a/20260603A09CMM00",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260613-2026工程数智大会-AI建筑黑科技.md",
+      "harvested_at": "2026-06-13T09:51:00",
+      "distilled": true,
+      "distilled_at": "2026-06-13T11:56:00"
+    },
+    "20260613-baiduagent26": {
+      "title": "AI Agent技术演进六大趋势2026",
+      "url": "https://developer.baidu.com/article/detail.html?id=7002573",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260613-百度开发者-AI Agent技术演进六大趋势2026.md",
+      "harvested_at": "2026-06-13T09:51:00",
+      "distilled": true,
+      "distilled_at": "2026-06-13T11:56:00"
+    },
+    "20260620-sohu26war": {
+      "title": "2026年6月AI巨头混战周报",
+      "url": "https://www.sohu.com/a/1035397029_122893087",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260620-搜狐科技-2026年6月AI巨头混战周报.md",
+      "harvested_at": "2026-06-20T09:49:00",
+      "distilled": true,
+      "distilled_at": "2026-06-20T10:15:00"
+    },
+    "20260620-sohu26shuffle": {
+      "title": "2026年6月AI模型格局大洗牌",
+      "url": "https://www.sohu.com/a/1037991307_122893087",
+      "file": "D:\\1052-OS\\brain\\raw_harvest\\20260620-搜狐科技-2026年6月AI模型格局大洗牌.md",
+      "harvested_at": "2026-06-20T09:49:00",
+      "distilled": true,
+      "distilled_at": "2026-06-20T10:15:00"
+    },
+    "20260620-清华大学": {
+      "title": "智能体安全研究报告2026",
+      "url": "https://www.sohu.com/a/1034036233_468661",
+      "file": "D:E2-OS\brain\raw_harvest60620-清华大学-智能体安全研究报告2026.md",
+      "harvested_at": "2026-06-20T13:55:00",
+      "distilled": false
+    },
+    "20260620-搜狐AI全景": {
+      "title": "2026年6月AI全景：智能体时代全面开启",
+      "url": "https://www.sohu.com/a/1035472711_122558976",
+      "file": "D:E2-OS\brain\raw_harvest60620-搜狐科技-2026年6月AI全景智能体时代.md",
+      "harvested_at": "2026-06-20T13:50:00",
+      "distilled": false
+    },
+    "63cb2538885c": {
+      "url": "https://www.sohu.com/a/1044027342_584838",
+      "title": "2026年6月AI产品创新与商业简报",
+      "file": "D:/1052-OS/brain/raw_harvest/20260704-搜狐科技-2026年6月AI产品创新与商业简报.md",
+      "harvested_at": "2026-07-04T09:14:08.329222",
+      "distilled": false
+    },
+    "bed18557e639": {
+      "url": "https://cloud.tencent.com/developer/article/2654878",
+      "title": "2026RAG全景从大模型到Agent记忆中枢",
+      "file": "D:/1052-OS/brain/raw_harvest/20260704-腾讯云-2026RAG全景从大模型到Agent记忆中枢.md",
+      "harvested_at": "2026-07-04T09:14:08.329349",
+      "distilled": false
+    },
+    "65ba8f3f9a2a": {
+      "url": "https://www.sohu.com/a/1037009022_121123989",
+      "title": "2026年12款AI视频工具全面对比",
+      "file": "D:/1052-OS/brain/raw_harvest/20260704-搜狐科技-2026年12款AI视频工具全面对比.md",
+      "harvested_at": "2026-07-04T09:14:08.329354",
+      "distilled": false
+    },
+    "8f7a1ed09dbd": {
+      "url": "https://www.news.cn/digital/20260604/9fd417bba7c74406afe49035bc5700e9/c.html",
+      "title": "建筑业智能建造加速落地AI驱动创新",
+      "file": "D:/1052-OS/brain/raw_harvest/20260704-新华网-建筑业智能建造加速落地AI驱动创新.md",
+      "harvested_at": "2026-07-04T09:14:08.329359",
+      "distilled": false
+    }
+  },
+  "module_index": {
+    "current_max": 170,
+    "last_merge": "2026-07-04T09:33:00",
+    "version": "v11.7",
+    "sk_md_count": 170
+  },
+  "last_distill_run": "2026-07-04T09:33:00",
+  "last_merge_run": "2026-07-04T09:33:00",
+  "merge_summary": {
+    "total_distilled_files": 66,
+    "merged_into_existing": 1,
+    "new_modules_added": 3,
+    "new_module_range": "168-170",
+    "strategy": "1处追加更新(#161) + 3个新模块(#168-#170)"
+  },
+  "distill_summary": {
+    "total_raw_files": 78,
+    "valid": 77,
+    "distilled": 83,
+    "skipped_garbled": 1,
+    "method": "LLM cognitive distillation (in-chat)"
+  },
+  "target_feeds": [
+    {
+      "name": "数字生命卡兹克",
+      "type": "wechat_sogou",
+      "wechat_id": "数字生命卡兹克",
+      "rss_fallback": "https://rsshub.app/wechat/mp/profile/卡兹克ID",
+      "keywords": [
+        "AI",
+        "Agent",
+        "Skill",
+        "认知蒸馏",
+        "数字生命"
+      ],
+      "status": "active"
+    },
+    {
+      "name": "林小卫很行",
+      "type": "wechat_sogou",
+      "wechat_id": "林小卫很行",
+      "rss_fallback": "https://rsshub.app/wechat/mp/profile/林小卫ID",
+      "keywords": [
+        "效率",
+        "AI工具",
+        "工作流",
+        "Obsidian"
+      ],
+      "status": "active"
+    },
+    {
+      "name": "工程智库",
+      "type": "wechat_sogou",
+      "wechat_id": "工程智库",
+      "rss_fallback": "",
+      "keywords": [
+        "工程",
+        "数字化",
+        "BIM",
+        "项目管理"
+      ],
+      "status": "active"
+    }
+  ],
+  "llm_settings": {
+    "provider": "minimax",
+    "base_url": "https://api.minimaxi.com/v1",
+    "model": "MiniMax-M2.7",
+    "max_tokens": 4096,
+    "temperature": 0.3,
+    "distill_prompt_template": "cognitive_distillation"
+  },
+  "obsidian_sync": {
+    "enabled": true,
+    "vault_path": "E:\\Obsidian\\7529工程知识库",
+    "last_sync": "2026-07-04T09:33:00",
+    "sync_raw": true,
+    "sync_distilled": true,
+    "sync_skill": true,
+    "sync_dirs": {
+      "raw": "05-Brain\\raw_harvest",
+      "distilled": "05-Brain\\distilled",
+      "skill": "05-Brain\\SKILL.md"
+    },
+    "note": "vault_path修正：原指向C:\\Users\\19586\\Documents\\Obsidian Vault不存在，实际库在E:\\Obsidian\\7529工程知识库"
+  },
+  "harvest_settings": {
+    "http_timeout": 30,
+    "min_content_length": 100,
+    "max_articles_per_feed": 20,
+    "rate_limit_seconds": 2,
+    "wechat_engine": "Chyroc/WechatSogou v4.5.4",
+    "primary_method": "wechat_sogou",
+    "fallback_method": "rss+requests",
+    "mini_max_web_crawl": {
+      "enabled": false,
+      "note": "待集成MiniMax LLM API网页爬取"
+    }
+  },
+  "created_at": "2026-05-17T20:00:00",
+  "updated_at": "2026-06-20T13:58:00",
+  "last_harvest_run": "2026-06-20T13:58:00",
+  "harvest_issues": {
+    "url_mismatches": 5,
+    "url_conflicts": 1,
+    "fetch_failures": 1,
+    "successful_enrichments": 1,
+    "notes": "Multiple URL mapping errors detected. Only 每日AIGC-养生 enriched successfully via web_fetch."
+  }
+}

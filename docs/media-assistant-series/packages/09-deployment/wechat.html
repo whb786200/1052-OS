@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>媒讯助手如何安装到其他电脑和云端</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;overflow-x:hidden;background:#f5f7f6;color:#1b2521;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.82}
+    main{box-sizing:border-box;max-width:760px;margin:0 auto;background:#fff;padding:28px 30px 48px}
+    .series{margin:0 0 18px;color:#087f4f;font-size:13px;font-weight:700}
+    .cover{display:block;width:100%;height:auto;margin:0 0 28px;border-radius:6px}
+    h1{margin:0 0 24px;font-size:30px;line-height:1.35;color:#102019}
+    h2{margin:38px 0 14px;padding-left:12px;border-left:4px solid #00a968;font-size:22px;line-height:1.45;color:#102019}
+    p{margin:14px 0;font-size:16px}
+    strong{color:#087f4f}
+    blockquote{margin:28px 0 0;padding:16px 18px;border-left:3px solid #00a968;background:#f1f8f4;color:#4a5e54;font-size:14px}
+    blockquote p{margin:0;font-size:14px}
+    table{display:block;width:100%;max-width:100%;overflow-x:auto;margin:20px 0;border-collapse:collapse;font-size:14px}
+    th,td{padding:10px 11px;border:1px solid #d8e3dd;text-align:left;vertical-align:top}
+    th{background:#edf7f1;color:#0c633f;font-weight:700}
+    code{padding:2px 5px;border-radius:3px;background:#edf2ef;color:#0b6841;font-family:Consolas,monospace;font-size:.92em}
+    pre{overflow:auto;margin:18px 0;padding:14px 16px;background:#0d1813;color:#d7efe3;border-radius:6px}
+    pre code{padding:0;background:transparent;color:inherit}
+    hr{border:0;border-top:1px solid #dce5e0;margin:32px 0}
+    @media(max-width:640px){main{padding:20px 18px 36px}h1{font-size:26px}h2{font-size:20px}table{font-size:12px}th,td{padding:8px}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="series">媒讯助手 · WHB 蜘蛛王媒体雷达系列</div>
+    <img class="cover" src="cover.png" alt="媒讯助手如何安装到其他电脑和云端">
+    <h1>媒讯助手如何安装到其他电脑和云端</h1>
+<p>能。</p>
+<p>媒讯助手已经是前后端分离的本地系统，理论上可以安装到其他 Windows 电脑，也可以部署到云服务器。</p>
+<p>但当前状态更准确的说法是：源码和运行链路已经具备迁移基础，还不是双击安装包。</p>
+<h2>另一台电脑需要什么</h2>
+<table>
+<thead>
+<tr>
+<th>组件</th>
+<th>当前用途</th>
+<th>迁移要求</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Node.js</td>
+<td>前端与后端运行</td>
+<td>安装兼容版本并执行依赖安装</td>
+</tr>
+<tr>
+<td>前端</td>
+<td>驾驶舱页面</td>
+<td>构建或运行 Vite 服务，默认 10052</td>
+</tr>
+<tr>
+<td>后端</td>
+<td>API、分析和报告</td>
+<td>构建或运行 Express 服务，默认 10053</td>
+</tr>
+<tr>
+<td>data 目录</td>
+<td>样本、状态、报告和审计</td>
+<td>整体迁移并保留目录权限</td>
+</tr>
+<tr>
+<td>Python 3.12</td>
+<td>MediaCrawler 本地验证</td>
+<td>建立独立虚拟环境</td>
+</tr>
+<tr>
+<td>uv</td>
+<td>Python 依赖管理</td>
+<td>同步采集器依赖</td>
+</tr>
+<tr>
+<td>浏览器登录态</td>
+<td>微博等授权采集</td>
+<td>在新电脑重新正常登录</td>
+</tr>
+<tr>
+<td>公众号下载工具</td>
+<td>公众号评论流程</td>
+<td>单独安装并验证路径</td>
+</tr>
+</tbody></table>
+<p>前端入口仍是：</p>
+<pre><code class="language-text">http://localhost:10052/market-demand
+</code></pre>
+<p>如果只复制源码，不复制 <code>data/market-demand</code>，驾驶舱能打开，但历史来源、样本、报告、断点和审计记录不会跟过去。</p>
+<h2>为什么现在还不是安装包</h2>
+<p>项目里已经有前端构建、后端构建和 Nginx 配置，但还缺一套面向普通电脑的完整安装交付：</p>
+<table>
+<thead>
+<tr>
+<th>待补能力</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>一键安装脚本</td>
+<td>自动检查 Node、Python、uv 和端口</td>
+</tr>
+<tr>
+<td>环境配置向导</td>
+<td>设置数据目录、API 地址和令牌</td>
+</tr>
+<tr>
+<td>Windows 服务</td>
+<td>开机启动并管理前后端进程</td>
+</tr>
+<tr>
+<td>数据迁移工具</td>
+<td>备份和恢复状态、样本、报告、审计</td>
+</tr>
+<tr>
+<td>采集器路径配置</td>
+<td>不把本机绝对路径写死</td>
+</tr>
+<tr>
+<td>健康检查</td>
+<td>一眼判断前端、后端、数据库和采集器是否正常</td>
+</tr>
+<tr>
+<td>升级与回滚</td>
+<td>新版本不破坏已有数据</td>
+</tr>
+</tbody></table>
+<p>所以“可以迁移”和“已经产品化安装”是两件事。</p>
+<p>当前适合技术人员按部署文档安装。下一步可以做成 Windows 安装器或 Docker 化服务。</p>
+<h2>云端部署要多两道门</h2>
+<p>项目规则要求所有工程和管理工具先本地验证，再部署云端。</p>
+<p>云端还必须补上访问控制和审计日志。</p>
+<p>后端支持通过 <code>MARKET_DEMAND_API_TOKEN</code> 保护市场需求接口。生产环境不应把 10053 端口直接暴露到公网，而应放在 HTTPS 反向代理后面，只允许受信任网络或前端访问。</p>
+<table>
+<thead>
+<tr>
+<th>云端要求</th>
+<th>目的</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>HTTPS</td>
+<td>保护登录令牌和数据传输</td>
+</tr>
+<tr>
+<td>API Token</td>
+<td>限制未授权访问</td>
+</tr>
+<tr>
+<td>反向代理</td>
+<td>隐藏后端端口并统一入口</td>
+</tr>
+<tr>
+<td>审计日志</td>
+<td>记录上传、导入、失败和操作者</td>
+</tr>
+<tr>
+<td>数据备份</td>
+<td>防止样本、报告和断点丢失</td>
+</tr>
+<tr>
+<td>最小权限</td>
+<td>限制谁能看原始评论和客户画像</td>
+</tr>
+</tbody></table>
+<h2>采集端和分析端可以拆开</h2>
+<p>更稳妥的产品形态是“本地采集，中心分析”。</p>
+<p>微博、小红书、抖音、快手的正常登录留在授权电脑上。采集器只把经过预检的标准文件投递到中心系统。云端负责去重、分析、画像、报表和多人协作。</p>
+<p>这样能减少把平台登录态放到服务器上的风险，也更符合不同电脑、不同账号、不同采集人员协同的现实。</p>
+<h2>商用前还要处理许可证</h2>
+<p>MediaCrawler 当前只适合非商业学习和本地验证。正式商用需要获得作者书面授权，或替换成允许商业使用的 API、数据服务或自研采集组件。</p>
+<p>公众号下载器和第三方微博工具也要分别检查许可证、安全性和导出字段。</p>
+<p>产品化不能只解决“能不能跑”。还要解决“谁允许它跑、数据由谁负责、出问题能不能追溯”。</p>
+<p><strong>安装包解决的是换一台电脑还能运行。访问控制、审计和许可证解决的是这个系统能不能长期运行。</strong></p>
+<blockquote>
+<p>数据来源：项目部署配置、系统文档、工程安全规则和工具审查记录。调研与撰写：AI（Codex）。主导与审校：WHB。创作时间：2026-07-14，基于真实项目日志整理，未进行虚构访谈。</p>
+</blockquote>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>热榜不是需求，评论才是</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;overflow-x:hidden;background:#f5f7f6;color:#1b2521;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.82}
+    main{box-sizing:border-box;max-width:760px;margin:0 auto;background:#fff;padding:28px 30px 48px}
+    .series{margin:0 0 18px;color:#087f4f;font-size:13px;font-weight:700}
+    .cover{display:block;width:100%;height:auto;margin:0 0 28px;border-radius:6px}
+    h1{margin:0 0 24px;font-size:30px;line-height:1.35;color:#102019}
+    h2{margin:38px 0 14px;padding-left:12px;border-left:4px solid #00a968;font-size:22px;line-height:1.45;color:#102019}
+    p{margin:14px 0;font-size:16px}
+    strong{color:#087f4f}
+    blockquote{margin:28px 0 0;padding:16px 18px;border-left:3px solid #00a968;background:#f1f8f4;color:#4a5e54;font-size:14px}
+    blockquote p{margin:0;font-size:14px}
+    table{display:block;width:100%;max-width:100%;overflow-x:auto;margin:20px 0;border-collapse:collapse;font-size:14px}
+    th,td{padding:10px 11px;border:1px solid #d8e3dd;text-align:left;vertical-align:top}
+    th{background:#edf7f1;color:#0c633f;font-weight:700}
+    code{padding:2px 5px;border-radius:3px;background:#edf2ef;color:#0b6841;font-family:Consolas,monospace;font-size:.92em}
+    pre{overflow:auto;margin:18px 0;padding:14px 16px;background:#0d1813;color:#d7efe3;border-radius:6px}
+    pre code{padding:0;background:transparent;color:inherit}
+    hr{border:0;border-top:1px solid #dce5e0;margin:32px 0}
+    @media(max-width:640px){main{padding:20px 18px 36px}h1{font-size:26px}h2{font-size:20px}table{font-size:12px}th,td{padding:8px}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="series">媒讯助手 · WHB 蜘蛛王媒体雷达系列</div>
+    <img class="cover" src="cover.png" alt="热榜不是需求，评论才是">
+    <h1>热榜不是需求，评论才是</h1>
+<p>“按照排行榜看看流量最大的公众号，以及爆款文章、相关文章、评论和回复。”</p>
+<p>这句话把项目从行业搜索推到了全网流量。</p>
+<p>工程 AI、CAD AI 可以做一个专题，但不能当成市场本身。真正要观察的是：今天什么内容获得了最大注意力，评论区里又出现了什么具体诉求。</p>
+<h2>排行榜只负责带路</h2>
+<p>微博热搜、小红书热榜、抖音热点、快手热榜、公众号榜单都很有价值。</p>
+<p>但它们只能回答“哪里热”。</p>
+<p>客户需求要回答的是另一组问题：谁在问、问什么、正在比较什么、什么时候要、愿意花多少钱。</p>
+<table>
+<thead>
+<tr>
+<th>数据</th>
+<th>能说明什么</th>
+<th>不能说明什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>热榜排名</td>
+<td>当前关注度</td>
+<td>用户一定愿意购买</td>
+</tr>
+<tr>
+<td>阅读或播放量</td>
+<td>内容传播规模</td>
+<td>评论就是需求</td>
+</tr>
+<tr>
+<td>点赞量</td>
+<td>情绪共鸣</td>
+<td>预算与采购阶段</td>
+</tr>
+<tr>
+<td>标题关键词</td>
+<td>采集方向</td>
+<td>客户真实问题</td>
+</tr>
+<tr>
+<td>评论与回复</td>
+<td>诉求、争议、比较、购买线索</td>
+<td>单独代表整个市场</td>
+</tr>
+</tbody></table>
+<p>所以系统给排行榜安排了一个克制的角色：种子源。</p>
+<p>榜单产生候选，候选变成来源，来源下面再挂采集触点。只有真实评论和回复进入标准样本库后，才允许参与需求判断。</p>
+<p><strong>热度是地图，不是证据。</strong></p>
+<h2>一个触点到底是什么</h2>
+<p>在媒讯助手里，一篇文章、一条微博、一个视频或一个问题页面，都可以成为触点。</p>
+<p>触点不只是 URL。它还要带着上下文一起进入系统：</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>platform</td>
+<td>区分平台规则和字段映射</td>
+</tr>
+<tr>
+<td>rankingSource</td>
+<td>记录来自哪个榜单或搜索入口</td>
+</tr>
+<tr>
+<td>rank</td>
+<td>保存当时排名</td>
+</tr>
+<tr>
+<td>heat</td>
+<td>保存当时热度指标</td>
+</tr>
+<tr>
+<td>articleUrl</td>
+<td>回到原始内容核验</td>
+</tr>
+<tr>
+<td>sourceName</td>
+<td>识别作者、账号或主题来源</td>
+</tr>
+<tr>
+<td>keyword</td>
+<td>解释为什么采这个触点</td>
+</tr>
+</tbody></table>
+<p>最终报告聚合了 780 个触点和 16 条采集线路。</p>
+<p>这时“全网”才不是一句口号。它变成了一张可以逐项核对的作业表。</p>
+<h2>高流量还要加高意图</h2>
+<p>只采最热内容，会得到很多围观和情绪。</p>
+<p>最终样本里，17,029 条评论只有 781 条被识别为有效需求，信号率约 5%。这说明泛流量里噪声很大。</p>
+<p>下一轮采集不能只追求更大流量，还要加入高意图入口：</p>
+<table>
+<thead>
+<tr>
+<th>高意图词</th>
+<th>可能出现的需求</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>推荐、怎么选</td>
+<td>评估和购买</td>
+</tr>
+<tr>
+<td>预算、多少钱</td>
+<td>价格敏感和预算区间</td>
+</tr>
+<tr>
+<td>避坑、翻车</td>
+<td>质量和安全顾虑</td>
+</tr>
+<tr>
+<td>有没有替代</td>
+<td>竞品比较和迁移意愿</td>
+</tr>
+<tr>
+<td>急需、马上要</td>
+<td>急迫程度</td>
+</tr>
+<tr>
+<td>求教程、发清单</td>
+<td>服务交付和内容产品</td>
+</tr>
+</tbody></table>
+<p>抖音“装修 避坑 预算”就是典型例子。评论里出现了“预算 20 万推荐一下”“150 平，预算十八万，有没有推荐”“发个详细单子给我”等明确表达。</p>
+<p>它们比一万条“来了”“支持”“哈哈”更接近产品决策。</p>
+<h2>平台之间不能相互代替</h2>
+<p>公众号样本最多，最后达到 12,469 条。但 2026-07-11 的审计仍判定报告未完成。</p>
+<p>原因很简单：微博、小红书、抖音、快手当时都是 0。</p>
+<p>不同平台承载的表达方式不同。微博更接近公共议题和实时情绪，小红书常见经验求助与抄作业，抖音和快手有大量生活决策与预算表达，公众号则适合长内容和垂直读者。</p>
+<p>只靠公众号，会把一个平台的用户结构误当成全网结构。</p>
+<p>最终门槛要求五个核心平台同时具备三样东西：真实评论、回复链、有效需求信号。</p>
+<p><strong>全网不是平台数量多。全网是关键平台之间能够互相校准。</strong></p>
+<blockquote>
+<p>数据来源：流量雷达、完成度审计与最终客户需求报告。调研与撰写：AI（Codex）。主导与审校：WHB。创作时间：2026-07-14，基于真实项目日志整理，未进行虚构访谈。</p>
+</blockquote>
+
+  </main>
+</body>
+</html>

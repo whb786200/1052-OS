@@ -1,0 +1,87 @@
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+data/
+*.log
+*.out.log
+*.err.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+backend/data/
+frontend/dist/
+AGENTS.md
+CHANGELOG.md
+.claude/
+*.egg-info/
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+.venv-crawl4ai-312/
+# Visual diff overlays generated during pixelmatch runs (baselines themselves are committed)
+frontend/e2e/baseline/*.diff.png
+
+# managed
+**.data.json
+**.node-persist**
+**_IGNORE_**
+# end managed
+
+# config — local credentials, cookies, and per-machine overrides
+config/
+
+# Local development environments and machine-specific assistants
+.venv*/
+.workbuddy/
+.nested-git-backup/
+.tmp/
+tmp/
+temp/
+backend/temp/
+**/__pycache__/
+*.py[cod]
+**/chrome_profile/
+**/browser_profile/
+**/user-data-dir/
+
+# Generated analysis, crawler, download, and runtime output
+.chunk_*.json
+.graphify_*
+.agents/graphify_*_output.json
+.cache_check_out.txt
+.sample_content.txt
+graphify-out/
+graphify_chunk_*.json
+artifacts/
+downloads/
+inbox/
+logs/
+backend/1052-osdownloads/
+cleanup_output.txt
+uncached_files.txt
+tmp_*
+
+# Local screenshots and generated media verification output
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.zip
+
+# Third-party working copies and generated content corpora
+vendor/
+open-source-watchlist/
+opendataloader-pdf/
+Unlimited-OCR/
+temp_autocad_mcp/
+wechat_articles_classification/
+wechat_relation_promo_series_*/
+
+# Root lockfile is not associated with a root package.json
+/package-lock.json

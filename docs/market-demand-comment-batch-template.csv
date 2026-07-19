@@ -1,0 +1,7 @@
+file,platform,sourceId,sourceName
+exports/weibo-rank-1-example.csv,weibo,c5d5805d-6ef8-4c08-ac67-7909236dda6a,台风巴威又睁眼了
+exports/weibo-rank-2-example.xlsx,weibo,8670edf4-ea53-41e9-9fc7-dc01aaa74881,功夫女足票房
+exports/xiaohongshu-rank-1-example.csv,xiaohongshu,,小红书热榜求推荐样例
+exports/zhihu-rank-1-example.csv,zhihu,,知乎热榜问题样例
+exports/douyin-rank-1-example.csv,douyin,,抖音热榜视频样例
+exports/kuaishou-rank-1-example.csv,kuaishou,,快手热榜视频样例

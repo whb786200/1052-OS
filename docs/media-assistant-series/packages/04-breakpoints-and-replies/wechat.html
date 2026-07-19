@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>采集最难的不是下载，是断点和回复链</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;overflow-x:hidden;background:#f5f7f6;color:#1b2521;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.82}
+    main{box-sizing:border-box;max-width:760px;margin:0 auto;background:#fff;padding:28px 30px 48px}
+    .series{margin:0 0 18px;color:#087f4f;font-size:13px;font-weight:700}
+    .cover{display:block;width:100%;height:auto;margin:0 0 28px;border-radius:6px}
+    h1{margin:0 0 24px;font-size:30px;line-height:1.35;color:#102019}
+    h2{margin:38px 0 14px;padding-left:12px;border-left:4px solid #00a968;font-size:22px;line-height:1.45;color:#102019}
+    p{margin:14px 0;font-size:16px}
+    strong{color:#087f4f}
+    blockquote{margin:28px 0 0;padding:16px 18px;border-left:3px solid #00a968;background:#f1f8f4;color:#4a5e54;font-size:14px}
+    blockquote p{margin:0;font-size:14px}
+    table{display:block;width:100%;max-width:100%;overflow-x:auto;margin:20px 0;border-collapse:collapse;font-size:14px}
+    th,td{padding:10px 11px;border:1px solid #d8e3dd;text-align:left;vertical-align:top}
+    th{background:#edf7f1;color:#0c633f;font-weight:700}
+    code{padding:2px 5px;border-radius:3px;background:#edf2ef;color:#0b6841;font-family:Consolas,monospace;font-size:.92em}
+    pre{overflow:auto;margin:18px 0;padding:14px 16px;background:#0d1813;color:#d7efe3;border-radius:6px}
+    pre code{padding:0;background:transparent;color:inherit}
+    hr{border:0;border-top:1px solid #dce5e0;margin:32px 0}
+    @media(max-width:640px){main{padding:20px 18px 36px}h1{font-size:26px}h2{font-size:20px}table{font-size:12px}th,td{padding:8px}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="series">媒讯助手 · WHB 蜘蛛王媒体雷达系列</div>
+    <img class="cover" src="cover.png" alt="采集最难的不是下载，是断点和回复链">
+    <h1>采集最难的不是下载，是断点和回复链</h1>
+<p>采集任务很少“顺利跑完”。</p>
+<p>公众号下载到一半会卡住。登录态会失效。平台会出现验证码。评论能拿到，二级回复却可能丢。一个工具显示退出码为 0，也不代表证据完整。</p>
+<p>这才是采集系统真正难的地方。</p>
+<h2>页码就是生产资产</h2>
+<p>原始公众号流程里，最关键的动作不是点击“批量下载”。</p>
+<p>是记住第几页卡住。</p>
+<p>如果没有断点，失败一次就要重跑。重跑会浪费时间，也可能产生重复数据，让需求数量被放大。</p>
+<p>媒讯助手把断点从人的记忆变成台账字段：</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>taskId</td>
+<td>唯一识别采集任务</td>
+</tr>
+<tr>
+<td>currentPage</td>
+<td>当前页码或游标</td>
+</tr>
+<tr>
+<td>status</td>
+<td>pending、running、blocked、completed</td>
+</tr>
+<tr>
+<td>outputFilePath</td>
+<td>本轮导出文件</td>
+</tr>
+<tr>
+<td>commentRows</td>
+<td>已采评论数量</td>
+</tr>
+<tr>
+<td>replyRows</td>
+<td>已采回复数量</td>
+</tr>
+<tr>
+<td>lastError</td>
+<td>最近失败原因</td>
+</tr>
+<tr>
+<td>nextAction</td>
+<td>下一次从哪里继续</td>
+</tr>
+</tbody></table>
+<p>断点续跑不是一个输入框。</p>
+<p>它是一套防止重复、遗漏和失忆的机制。</p>
+<h2>回复链为什么重要</h2>
+<p>一级评论经常只是一个问题。</p>
+<p>真正有价值的信息藏在回复里：作者有没有回答、其他用户是否补充预算、有没有人反驳、问题是否已经解决、同类需求是否重复出现。</p>
+<p>最终数据里，公众号保留了 6,064 条回复链，抖音 3,184 条，小红书 247 条，快手 42 条，微博 4 条。</p>
+<p>这些数字不是装饰。没有回复关系，系统只能看到一句孤立文本。</p>
+<p>有了回复关系，才能看见需求如何展开。</p>
+<table>
+<thead>
+<tr>
+<th>孤立评论</th>
+<th>加上回复链后</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>“多少钱”</td>
+<td>能看到报价、地区差异和用户是否接受</td>
+</tr>
+<tr>
+<td>“求推荐”</td>
+<td>能看到推荐条件、反对意见和最终选择</td>
+</tr>
+<tr>
+<td>“装不上”</td>
+<td>能看到环境、型号、解决办法和失败结果</td>
+</tr>
+<tr>
+<td>“能发我吗”</td>
+<td>能看到内容交付是否形成重复需求</td>
+</tr>
+</tbody></table>
+<p><strong>评论告诉你用户开口了。回复链告诉你这件事后来怎么样。</strong></p>
+<h2>一次真实修复</h2>
+<p>快手首轮采集拿到了 313 条评论，但诊断报告显示回复数为 0。</p>
+<p>如果只看“有文件、有评论、退出码 0”，这次任务似乎已经成功。</p>
+<p>系统没有放行。</p>
+<p>它把结果标成 <code>needs-review</code>，要求补回 <code>replyTo</code> 关系。后续通过解析运行日志里的真实回复目标，修复了混合编码和换行问题，最终恢复出 42 条回复链。</p>
+<p>这个例子说明了一件事：采集成功和证据合格不是同一个状态。</p>
+<h2>卡住以后，系统要说人话</h2>
+<p>后台错误通常很长。作业人员真正需要的是三句话：卡在哪里、已经拿到多少、下一步做什么。</p>
+<p>所以诊断层把原始日志转换成动作：</p>
+<table>
+<thead>
+<tr>
+<th>诊断</th>
+<th>下一步</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>登录失效</td>
+<td>打开正常浏览器完成登录后重跑</td>
+</tr>
+<tr>
+<td>风险验证</td>
+<td>停止自动动作，等待人工处理</td>
+</tr>
+<tr>
+<td>有评论无回复</td>
+<td>检查二级回复参数和映射字段</td>
+</tr>
+<tr>
+<td>有文件无原文链接</td>
+<td>不入库，补可追踪链接</td>
+</tr>
+<tr>
+<td>文件重复</td>
+<td>比对 SHA-256，拒绝重复导入</td>
+</tr>
+<tr>
+<td>任务中断</td>
+<td>从台账页码或游标继续</td>
+</tr>
+</tbody></table>
+<p>真正稳定的系统，不是假装永远不失败。</p>
+<p>它要让失败可见、可恢复、可复验。</p>
+<blockquote>
+<p>数据来源：采集就绪预检、MediaCrawler 运行诊断和快手回复链修复记录。调研与撰写：AI（Codex）。主导与审校：WHB。创作时间：2026-07-14，基于真实项目日志整理，未进行虚构访谈。</p>
+</blockquote>
+
+  </main>
+</body>
+</html>

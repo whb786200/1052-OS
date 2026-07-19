@@ -1,0 +1,11 @@
+{
+  "title": "热榜不是需求，评论才是",
+  "digest": "我们如何把公众号、微博、小红书、抖音、快手热榜变成采集触点，同时避免把流量误判成客户需求。",
+  "author": "WHB",
+  "cover_image": "cover.png",
+  "outputs": {
+    "wechat": {
+      "html": "wechat.html"
+    }
+  }
+}

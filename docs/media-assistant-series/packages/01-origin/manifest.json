@@ -1,0 +1,11 @@
+{
+  "title": "从一个会卡住的公众号下载器开始",
+  "digest": "媒讯助手不是从大屏开始的，而是从人工点击、采集卡住和断点续跑这些真实问题开始。",
+  "author": "WHB",
+  "cover_image": "cover.png",
+  "outputs": {
+    "wechat": {
+      "html": "wechat.html"
+    }
+  }
+}

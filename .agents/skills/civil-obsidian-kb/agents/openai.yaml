@@ -1,0 +1,4 @@
+interface:
+  display_name: "Civil Obsidian KB"
+  short_description: "Maintain civil Obsidian vaults safely"
+  default_prompt: "Use the Civil Obsidian KB skill to safely maintain, recover, automate, or inspect the civil engineering Obsidian vault."

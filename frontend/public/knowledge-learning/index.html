@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0c0a" />
+    <title>关键基础设施 AI 操作系统学习库</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css?v=20260709-layout-fix" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">I</span>
+        <span>
+          <span class="brand-title">Infra AI OS</span>
+          <span class="brand-subtitle">关键基础设施学习库</span>
+        </span>
+      </a>
+
+      <nav class="header-spaces" id="headerSpaces" aria-label="学习空间"></nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="importButton" type="button" title="导入内容" aria-label="导入内容"></button>
+        <button class="icon-button" id="exportButton" type="button" title="导出数据" aria-label="导出数据"></button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img class="hero-image" src="./assets/industrial-control-hero.png" alt="关键基础设施 AI 操作系统控制层视觉图" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Critical Infrastructure AI Operating System</p>
+          <h1>用一套逻辑重新组织工程知识与 AI 运营能力</h1>
+          <p class="hero-lead">
+            参考 1001 的产品叙事，把 IMA 工程资料、关键基础设施场景和自动化能力重排为战略叙事、系统架构、场景模型、知识资产和执行转化五层。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#catalog">开始学习</a>
+            <button class="ghost-link" id="jumpLibrary" type="button">查看专题库</button>
+          </div>
+          <div class="hero-stats" id="heroStats"></div>
+        </div>
+      </section>
+
+      <section class="os-steps" aria-label="AI 操作系统三步法">
+        <article>
+          <span>01</span>
+          <h2>拢数据</h2>
+          <p>依托 ERP、传感器、工单和现场系统，把散落数据汇聚成统一运营层。</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>建活模型</h2>
+          <p>把资产、流程、依赖和约束纳入模型，让工地、机场或港口持续在线。</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2>预判执行</h2>
+          <p>判断接下来哪里会出问题，给出指令，并把执行结果反写回模型。</p>
+        </article>
+      </section>
+
+      <section class="architecture-section" aria-label="知识架构地图">
+        <div class="architecture-copy">
+          <p class="eyebrow">Knowledge Architecture</p>
+          <h2>先建逻辑，再放资料</h2>
+          <p>
+            知识库不应该从文件夹开始，而应该从使用逻辑开始：为什么需要它、系统如何运转、在哪些场景里用、哪些资料能变成规则、最后如何执行。
+          </p>
+        </div>
+        <div class="architecture-map" id="architectureMap"></div>
+      </section>
+
+      <section class="catalog-shell" id="catalog">
+        <div class="catalog-toolbar">
+          <div>
+            <p class="eyebrow">Library</p>
+            <h2 id="spaceTitle">学习路线</h2>
+          </div>
+          <label class="command" aria-label="搜索内容">
+            <span id="searchIcon" aria-hidden="true"></span>
+            <input id="searchInput" type="search" placeholder="搜索 战略、活模型、机场、IMA、云开发、小程序广告" autocomplete="off" />
+          </label>
+        </div>
+
+        <div class="space-tabs" id="spaceTabs" aria-label="学习空间切换"></div>
+
+        <div class="filter-row">
+          <div class="segmented" id="typeTabs" aria-label="内容类型筛选"></div>
+          <div class="tag-strip" id="tagStrip" aria-label="标签筛选"></div>
+        </div>
+
+        <div class="learning-grid">
+          <aside class="learning-panel" aria-label="学习计划">
+            <div class="panel-head">
+              <p class="eyebrow">Plan</p>
+              <h3>当前学习计划</h3>
+            </div>
+            <p id="spaceDescription" class="space-description"></p>
+            <div class="queue-pills" id="queuePills"></div>
+            <div class="plan-list" id="planList"></div>
+          </aside>
+
+          <section class="module-stage" aria-label="学习模块">
+            <div class="stage-head">
+              <div>
+                <p class="eyebrow">Modules</p>
+                <h3 id="moduleCount">学习模块</h3>
+              </div>
+              <button class="text-button" id="clearFilters" type="button">清除筛选</button>
+            </div>
+            <div class="module-grid" id="moduleGrid"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="insight-band">
+        <div class="insight-head">
+          <div>
+            <p class="eyebrow">Matrix</p>
+            <h2>资料主题矩阵</h2>
+          </div>
+          <p id="matrixSummary"></p>
+        </div>
+        <div class="matrix-grid" id="matrixGrid"></div>
+      </section>
+    </main>
+
+    <aside class="reader" id="reader" hidden>
+      <div class="reader-backdrop" id="readerBackdrop"></div>
+      <article class="reader-panel" aria-labelledby="readerTitle">
+        <header class="reader-header">
+          <div>
+            <p class="reader-kind" id="readerKind"></p>
+            <h2 id="readerTitle"></h2>
+          </div>
+          <div class="reader-actions">
+            <button class="icon-button" id="pinButton" type="button" title="加入学习队列" aria-label="加入学习队列"></button>
+            <button class="icon-button" id="completeButton" type="button" title="标记完成" aria-label="标记完成"></button>
+            <button class="icon-button" id="closeReader" type="button" title="关闭" aria-label="关闭"></button>
+          </div>
+        </header>
+        <div class="reader-meta" id="readerMeta"></div>
+        <div class="reader-body" id="readerBody"></div>
+      </article>
+    </aside>
+
+    <aside class="import-drawer" id="importDrawer" hidden>
+      <div class="drawer-backdrop" id="drawerBackdrop"></div>
+      <form class="drawer-panel" id="importForm">
+        <header class="drawer-header">
+          <div>
+            <p class="eyebrow">Add</p>
+            <h2>导入资料或教程</h2>
+          </div>
+          <button class="icon-button" id="closeDrawer" type="button" title="关闭" aria-label="关闭"></button>
+        </header>
+        <label>
+          标题
+          <input id="importTitle" required placeholder="例如：安全检查资料学习卡" />
+        </label>
+        <label>
+          类型
+          <select id="importType">
+            <option value="course">课程</option>
+            <option value="playbook">手册</option>
+            <option value="project">项目</option>
+          </select>
+        </label>
+        <label>
+          标签
+          <input id="importTags" placeholder="用逗号分隔，例如 安全, 施工, IMA" />
+        </label>
+        <label>
+          正文
+          <textarea id="importBody" rows="9" required placeholder="粘贴资料摘要、学习卡片、Markdown 提纲或教程正文"></textarea>
+        </label>
+        <button class="primary-action" type="submit">保存到本地学习系统</button>
+      </form>
+    </aside>
+
+    <script src="./content.js?v=20260709-layout-fix"></script>
+    <script src="./app.js?v=20260709-layout-fix"></script>
+  </body>
+</html>

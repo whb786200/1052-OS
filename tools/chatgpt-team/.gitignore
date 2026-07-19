@@ -1,0 +1,7 @@
+# ChatGPT_team 工作目录 — 敏感数据，勿提交
+chatgpt_sessions/
+codex_tokens/
+registered_only.txt
+register_only_failed.txt
+ChatGPT_team.config.local.json
+*.log

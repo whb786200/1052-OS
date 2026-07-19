@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>驾驶舱不是大屏，是一套作业系统</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;overflow-x:hidden;background:#f5f7f6;color:#1b2521;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.82}
+    main{box-sizing:border-box;max-width:760px;margin:0 auto;background:#fff;padding:28px 30px 48px}
+    .series{margin:0 0 18px;color:#087f4f;font-size:13px;font-weight:700}
+    .cover{display:block;width:100%;height:auto;margin:0 0 28px;border-radius:6px}
+    h1{margin:0 0 24px;font-size:30px;line-height:1.35;color:#102019}
+    h2{margin:38px 0 14px;padding-left:12px;border-left:4px solid #00a968;font-size:22px;line-height:1.45;color:#102019}
+    p{margin:14px 0;font-size:16px}
+    strong{color:#087f4f}
+    blockquote{margin:28px 0 0;padding:16px 18px;border-left:3px solid #00a968;background:#f1f8f4;color:#4a5e54;font-size:14px}
+    blockquote p{margin:0;font-size:14px}
+    table{display:block;width:100%;max-width:100%;overflow-x:auto;margin:20px 0;border-collapse:collapse;font-size:14px}
+    th,td{padding:10px 11px;border:1px solid #d8e3dd;text-align:left;vertical-align:top}
+    th{background:#edf7f1;color:#0c633f;font-weight:700}
+    code{padding:2px 5px;border-radius:3px;background:#edf2ef;color:#0b6841;font-family:Consolas,monospace;font-size:.92em}
+    pre{overflow:auto;margin:18px 0;padding:14px 16px;background:#0d1813;color:#d7efe3;border-radius:6px}
+    pre code{padding:0;background:transparent;color:inherit}
+    hr{border:0;border-top:1px solid #dce5e0;margin:32px 0}
+    @media(max-width:640px){main{padding:20px 18px 36px}h1{font-size:26px}h2{font-size:20px}table{font-size:12px}th,td{padding:8px}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="series">媒讯助手 · WHB 蜘蛛王媒体雷达系列</div>
+    <img class="cover" src="cover.png" alt="驾驶舱不是大屏，是一套作业系统">
+    <h1>驾驶舱不是大屏，是一套作业系统</h1>
+<p>很多“驾驶舱”打开以后，只有图表。</p>
+<p>媒讯助手不能这样做。</p>
+<p>因为采集工作每天都会遇到缺文件、登录失效、字段不齐、回复链丢失和报告过期。用户需要的不只是看见结果，还要知道下一步点哪里。</p>
+<h2>驾驶舱在哪里</h2>
+<p>当前本地入口是：</p>
+<pre><code class="language-text">http://localhost:10052/market-demand
+</code></pre>
+<p>前端运行在 10052 端口，后端 API 运行在 10053 端口。页面路由已经接入 1052 OS 左侧导航的“需求雷达”。</p>
+<p>它不是独立演示页，而是现有系统的一部分。</p>
+<h2>第一屏先回答五个问题</h2>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>对应区域</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>系统现在在干什么</td>
+<td>蜘蛛王状态与平台节点</td>
+</tr>
+<tr>
+<td>数据够不够</td>
+<td>成熟度与完成度审计</td>
+</tr>
+<tr>
+<td>哪个平台缺口最大</td>
+<td>平台证据卡和阻塞项</td>
+</tr>
+<tr>
+<td>今天先采什么</td>
+<td>优先采集作业与任务卡</td>
+</tr>
+<tr>
+<td>采完以后做什么</td>
+<td>投递、入库、分析和报告动作</td>
+</tr>
+</tbody></table>
+<p>这五个问题决定了驾驶舱的结构。</p>
+<p>不是先选图表，再往里塞数据。</p>
+<h2>蜘蛛王是状态机</h2>
+<p>搜索评论时，眼睛移动。</p>
+<p>采集时，对应平台节点点亮。处理评论时 WHB 变红，处理完成后变绿。某条线路遇到登录、风险验证或字段问题时，线路进入异常状态。</p>
+<p>这套动画的本质是状态机。</p>
+<p>它把后台的 <code>idle</code>、<code>searching</code>、<code>collecting</code>、<code>processing</code>、<code>complete</code> 和 <code>blocked</code> 翻译成视觉语言。</p>
+<h2>页面必须能干活</h2>
+<p>驾驶舱已经接入的作业能力包括：</p>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>媒体雷达</td>
+<td>登记榜单、来源、候选和触点</td>
+</tr>
+<tr>
+<td>本机扫描</td>
+<td>发现本地授权导出文件</td>
+</tr>
+<tr>
+<td>采集任务</td>
+<td>下载模板、查看目标评论与回复数</td>
+</tr>
+<tr>
+<td>投递箱</td>
+<td>上传单触点或批量回填文件</td>
+</tr>
+<tr>
+<td>预检</td>
+<td>检查正文、链接、作者、时间和回复关系</td>
+</tr>
+<tr>
+<td>入库</td>
+<td>标准化、去重并记录文件签名</td>
+</tr>
+<tr>
+<td>审计</td>
+<td>记录上传、入库、失败和操作者</td>
+</tr>
+<tr>
+<td>智能分析</td>
+<td>聚合线路、需求、画像、急迫度和预算</td>
+</tr>
+<tr>
+<td>报告</td>
+<td>生成客户需求报告并保留历史版本</td>
+</tr>
+</tbody></table>
+<p>这就是为什么驾驶舱不能只做成漂亮大屏。</p>
+<p>它必须同时是雷达、派工台、质检台和报告台。</p>
+<h2>从 80 分到 100 分</h2>
+<p>2026-07-11 的驾驶舱显示成熟度 80/100。公众号有 12,469 条样本，微博、小红书、抖音、快手仍是 0。验收区域明确显示“未完成”。</p>
+<p>这比显示一张好看的饼图更有价值。</p>
+<p>用户能直接看到哪四个平台缺失、要补多少评论与回复、回传文件应该放哪里、审计通过后才能做什么。</p>
+<p>2026-07-14，五个平台补齐，成熟度到 100/100，阻塞缺口归零。</p>
+<p>驾驶舱记录的不只是最终数字，还记录一份报告是如何从“不够可信”走到“可以验收”的。</p>
+<h2>下一版应该增加什么</h2>
+<p>完成报告以后，驾驶舱进入产品化阶段。</p>
+<p>下一批重点不是再加几个装饰图表，而是增加周度趋势、需求聚类对比、画像切片、预算分布、研发机会看板、客户线索池和访谈闭环。</p>
+<p>同时保留一个原则：每个结论都能点回原始评论和回复。</p>
+<p><strong>驾驶舱不是展示答案的地方。驾驶舱是让答案可追踪、让下一步可执行的地方。</strong></p>
+<blockquote>
+<p>数据来源：前端需求雷达页面、系统文档和完成度审计。调研与撰写：AI（Codex）。主导与审校：WHB。创作时间：2026-07-14，基于真实项目日志整理，未进行虚构访谈。</p>
+</blockquote>
+
+  </main>
+</body>
+</html>

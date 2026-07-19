@@ -1,0 +1,4 @@
+platform,note_id,aweme_id,mid,user_id,note_title,note_url,nickname,comment_content,create_time,parent_comment_id,liked_count
+xiaohongshu,668000000000000000000001,,,,"装修预算避坑清单",https://www.xiaohongshu.com/explore/668000000000000000000001,样例用户A,预算20万以内有没有靠谱的全包方案，怕后期增项,1783761200,,12
+douyin,,7400000000000000001,,,"手机推荐避坑",,样例用户B,3000以内拍照好一点的手机求推荐，售后要稳,1783761300000,,35
+weibo,,,Oabc123456,1234567890,"微博热帖样例",,样例用户C,这个工具能不能把评论和二级回复一起导出来，还要支持断点续跑,2026-07-11,root-1,8

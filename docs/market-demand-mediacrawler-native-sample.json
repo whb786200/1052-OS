@@ -1,0 +1,29 @@
+{
+  "platform": "xiaohongshu",
+  "data": {
+    "comments": [
+      {
+        "comment_id": "c-root-001",
+        "note_id": "66aabbcc0000000012345678",
+        "xsec_token": "sample_xsec_token",
+        "source_keyword": "装修 避坑 预算",
+        "nickname": "sample-owner",
+        "content": "想先看一份预算清单，怕签合同后不断加项。",
+        "create_time": 1783752600,
+        "parent_comment_id": "0",
+        "sub_comment_count": "2"
+      },
+      {
+        "comment_id": "c-reply-001",
+        "note_id": "66aabbcc0000000012345678",
+        "xsec_token": "sample_xsec_token",
+        "source_keyword": "装修 避坑 预算",
+        "nickname": "sample-replier",
+        "content": "最好把材料品牌、面积、人工费拆开，不然不好比价。",
+        "create_time": 1783752660,
+        "parent_comment_id": "c-root-001",
+        "sub_comment_count": "0"
+      }
+    ]
+  }
+}

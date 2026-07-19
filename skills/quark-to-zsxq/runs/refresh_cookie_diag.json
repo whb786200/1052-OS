@@ -1,0 +1,262 @@
+{
+  "current_url": "https://pan.quark.cn/list#/list/all",
+  "cookie_field_count": 69,
+  "cookie_length": 1643,
+  "captured_drive_cookie": true,
+  "captured_best_cookie": false,
+  "has_ctoken": true,
+  "has_b_user_id": true,
+  "has_up_f7e": false,
+  "validation_error": "config code=31001 message=require login [guest]",
+  "browser_validation": "browser non-json status=200 content-type=application/json;charset=UTF-8",
+  "network_log": [
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/behavior/recent/list",
+      "status": 200,
+      "code": 0,
+      "message": "ok"
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/auth/pc/flush",
+      "status": 200,
+      "code": 0,
+      "message": "ok"
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/share/mypage/detail",
+      "status": 200,
+      "code": 0,
+      "message": "ok"
+    },
+    {
+      "host": "track.lc.quark.cn",
+      "path": "/collect",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/products/sold/scene",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/behavior/recent/count",
+      "status": 200,
+      "code": 0,
+      "message": "ok"
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/activ/manage/coupon/available",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/share/sharepage/dir",
+      "status": 200,
+      "code": 0,
+      "message": "ok"
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/system_path",
+      "status": 200,
+      "code": 0,
+      "message": "ok"
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/system_path",
+      "status": 200,
+      "code": 0,
+      "message": "ok"
+    },
+    {
+      "host": "pan.quark.cn",
+      "path": "/account/usercode",
+      "status": 200,
+      "code": "OK",
+      "message": ""
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/share/update_list",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/config",
+      "status": 401
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "b.quark.cn",
+      "path": "/apps/VZXnhXMpc/routes/C35D8HFRi",
+      "status": 200
+    },
+    {
+      "host": "pan.quark.cn",
+      "path": "/api/ab",
+      "status": 200,
+      "code": "OK",
+      "message": ""
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "drive-pc.quark.cn",
+      "path": "/1/clouddrive/file/sort",
+      "status": 200,
+      "code": 0,
+      "message": ""
+    },
+    {
+      "host": "px.wpk.quark.cn",
+      "path": "/api/v1/jssdk/upload",
+      "status": 200
+    },
+    {
+      "host": "pan.quark.cn",
+      "path": "/api/version",
+      "status": 200,
+      "code": "OK",
+      "message": ""
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>工程人的智库 · 动物工程师登录</title>
+    <meta
+      name="description"
+      content="土拨鼠和海獭组成的自然界土木工程人登录页原型。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="login-scene">
+      <section class="hero-side" aria-label="动物工程师插画">
+        <div class="terrain" aria-hidden="true">
+          <div class="sky-band"></div>
+          <div class="meadow-band"></div>
+          <div class="soil-cut">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="water-cut"></div>
+        </div>
+
+        <div class="mascot-stage" id="mascotStage">
+          <article class="mascot groundhog" aria-label="土拨鼠工程师">
+            <div class="helmet"></div>
+            <div class="head">
+              <span class="ear ear-left"></span>
+              <span class="ear ear-right"></span>
+              <span class="eye eye-left"><i></i></span>
+              <span class="eye eye-right"><i></i></span>
+              <span class="nose"></span>
+              <span class="mouth"></span>
+              <span class="whisker whisker-left"></span>
+              <span class="whisker whisker-right"></span>
+            </div>
+            <div class="body">
+              <span class="vest"></span>
+              <span class="paw paw-left"></span>
+              <span class="paw paw-right"></span>
+              <span class="tool shovel"></span>
+            </div>
+            <div class="label">土拨鼠 · 地下空间</div>
+          </article>
+
+          <article class="mascot otter" aria-label="海獭工程师">
+            <div class="head">
+              <span class="ear ear-left"></span>
+              <span class="ear ear-right"></span>
+              <span class="eye eye-left"><i></i></span>
+              <span class="eye eye-right"><i></i></span>
+              <span class="nose"></span>
+              <span class="mouth"></span>
+            </div>
+            <div class="body">
+              <span class="blueprint"></span>
+              <span class="paw paw-left"></span>
+              <span class="paw paw-right"></span>
+              <span class="tool ruler"></span>
+            </div>
+            <div class="label">海獭 · 水域结构</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="login-panel" aria-label="登录">
+        <div class="brand-block">
+          <p>工程人的智库</p>
+          <h1>自然界土木工程人</h1>
+          <span>用一只会打洞的土拨鼠和一只会用工具的海獭，做一个更有记忆点的登录入口。</span>
+        </div>
+
+        <form class="login-form" id="loginForm">
+          <label>
+            账号
+            <input name="account" autocomplete="username" placeholder="邮箱或手机号" />
+          </label>
+          <label>
+            密码
+            <input
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="输入密码"
+              id="passwordInput"
+            />
+          </label>
+          <div class="form-row">
+            <label class="remember">
+              <input type="checkbox" />
+              记住我
+            </label>
+            <a href="mailto:195860435@qq.com">联系管理员</a>
+          </div>
+          <button type="submit">进入工作台</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

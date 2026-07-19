@@ -1,0 +1,4 @@
+platform,sourceName,rankingSource,rank,heatScore,publishedAt,articleTitle,articleUrl,author,content,replyTo
+weibo,微博热搜示例,微博热搜,1,1280万,2026-07-11,示例微博热帖,https://weibo.com/example/post,示例用户,预算5000以内有没有推荐的手机，拍照稳定、售后可靠，最近准备购买,
+wechat,公众号爆文示例,新榜热文榜,3,10w+,2026-07-11,示例公众号爆文,https://mp.weixin.qq.com/s/example,示例留言用户,这个工具能不能只导出评论及回复，并且支持断点续采？,作者
+xiaohongshu,小红书爆款笔记示例,小红书热榜,5,8万赞,2026-07-11,示例爆款笔记,https://www.xiaohongshu.com/explore/example,示例用户,求推荐能自动汇总评论需求和客户画像的系统，最好能导出Excel,

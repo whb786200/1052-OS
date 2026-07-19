@@ -1,0 +1,515 @@
+[
+  {
+    "no": 1,
+    "i": 7,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\007.jpg",
+    "width": 610,
+    "height": 610,
+    "label": "北京市 北京校友会 联系人：凌华",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/L7h7rzDcRxThZGYricTy5k5LnJwKyfQibuk1DIiblW5qia0PY3fTWf20ldCzcO00fOYLrDfMQtCPMrvic9iame5V4KGnfic9rI0pXahnZdqN40mAicc/640?wx_fmt=jpeg&from=appmsg"
+  },
+  {
+    "no": 2,
+    "i": 8,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\008.png",
+    "width": 788,
+    "height": 788,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 上海市 上海校友会 联系人：张长松",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxRiaZoHXicZ12ZDIKkfgZQpzCvSP2JfXLLI7TcOIx0PE5wt0zcn30LicibMnm0qTJPfL82rFvB7h21n1SE1KjELv3eLOrc7S7KFhmM/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 3,
+    "i": 9,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\009.png",
+    "width": 730,
+    "height": 730,
+    "label": "style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 粤港澳大湾区 粤港澳校友会 联系人：翟锐根",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxTu0BYiallHNhwIAjibhu93LejrbAMrjwbibDo10BBczl0JdzJVc3RcicYzmcjN1mia6V4nNANPazFb8kCh5zGtExIbsvsv1z9101Dc/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 4,
+    "i": 10,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\010.png",
+    "width": 503,
+    "height": 503,
+    "label": "ction style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 广州校友分会 联系人：徐少先",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxTNg29v0rib3RNYm3nLNSibeM3qvgiaVWo6qDtIEOPBmp3NFOZyib1wrzEZeVm5DssHZCOPxtVv3k3wI2CXjZtWs96IzHYGb2EXkiaA/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 5,
+    "i": 11,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\011.png",
+    "width": 748,
+    "height": 748,
+    "label": "n style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 深圳校友分会 联系人：曹田嘉子",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxS1UUtCH9usQmZiceAcf62BkQ7DIu7az3O6nQvhrpEu1PSmRA15dLFibelIZrjkcd7wgzIsibc0KVdjfmkngYOK4pyZJkUjPhPkMM/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 6,
+    "i": 12,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\012.png",
+    "width": 748,
+    "height": 748,
+    "label": "tion style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 佛山校友分会 联系人：张军科",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxQKs2QjqOoPTd8S0eJNWy1xdCMwQD8ZyO0ugcv2bSKj1Uyx2jUuXnaJpIia0s4q2xnlA6KKafvZxhmocich3HQk4oZRx5Of404Ng/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 7,
+    "i": 13,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\013.png",
+    "width": 846,
+    "height": 846,
+    "label": "> 中山校友分会 联系人：曹量",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxTGmabfvLI7FUn5x0fdibAWEuicQ33Nk4Dibj5LKCibYbibypo7QSicXLPgsUn3EHkj0rVcTdlNt61FAaaxicazbPOG9eLicP5faAGibfIQ/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 8,
+    "i": 14,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\014.png",
+    "width": 430,
+    "height": 433,
+    "label": "tyle=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 珠海校友分会 联系人：安德法",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxTvkLhscuslPp7FIphOWFBIRLYMVapHDOZZSBulVCSGRc2shxtyNibOtomUpPUJEHvTHsCbSa4egzfBhl4ezYicBQvKCH5GkQZ7w/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 9,
+    "i": 15,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\015.png",
+    "width": 435,
+    "height": 436,
+    "label": "n> 东莞校友分会 联系人：田晓龙",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxQsicHotiaZJ73OeBe5d8AzI97gebw0tsquw5st86TuInF7vQI1LvQzQzQibsASKW3kqm7ExETudiaWAYuphryj1mhSjmvWhlPTFLo/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 10,
+    "i": 16,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\016.png",
+    "width": 792,
+    "height": 792,
+    "label": "西樵校友分会 联系人：许高平",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxRq4TRCaia7ej0ReAqoSIEicFJgVuibnPsgf1XzoaLaHdNNDFics6wrWNhE5cQWk0DJzx6lOLDKM8f0S5k3huLsPsickstsPctgyA6c/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 11,
+    "i": 17,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\017.png",
+    "width": 871,
+    "height": 871,
+    "label": "ction style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 惠州校友分会 联系人：徐丽丽",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxSrhPIvE5sLL9ibtRq3bvsfFibtziaQTBQeOoTo2unfvUXpP5tpXjg0HmoWSpxic07kZOorF4xCFXomlUeOEKlvfQqvcg9rDrAIX6c/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 12,
+    "i": 18,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\018.png",
+    "width": 662,
+    "height": 662,
+    "label": "ion style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 江门校友分会 联系人：夏德慧",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxSFb9rvjMc3rI4tE515br65EBvO4LvfxqXmg9u0g9IIibDmpzd2QoF2x5eoU7dw5v8xPwEoFnNKGHmlSWN8a20nAaO225x6WTQQ/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 13,
+    "i": 19,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\019.png",
+    "width": 735,
+    "height": 735,
+    "label": "n> 溢达校友分会 联系人：袁辉",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxReqKQ91ke3r03KYzs1XJ7gOYdu7fYfBomWiaPFxCoPYqKwKQSw89TT4aTWqsXKoD0h3vFCia5INo7sEHmvh4Z1ZtYjKDYaiaavcE/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 14,
+    "i": 20,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\020.png",
+    "width": 842,
+    "height": 842,
+    "label": ";box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 染整校友分会 联系人：刘海侠",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxQm5yqiahTlM4YWMkaicAKHoDrVb8QyosvN0Ia9mdxIAqttYYFchdO4Heh0hfmBN0ibzN69mVv6Vv0IFSZS7wCfoJNBmmWUQN2rMA/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 15,
+    "i": 21,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\021.png",
+    "width": 770,
+    "height": 770,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 浙江省 杭州湾校友会 联系人：胡罡",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxTic4FPDvkrZDzutMA7oKzX49qppXwPjfAAlPGokL8PQ85GfNYBYJshjGv7Xc40h99wnv7M4m1mKFHVOr4jyxAeYUAaTyanLyrM/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 16,
+    "i": 22,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\022.png",
+    "width": 740,
+    "height": 740,
+    "label": "> 杭州校友分会 联系人：陈灵巧",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxSoOVsLv9mwpyWOEMCVVooYGoxibLVo1HpIPF1dTjtVdk1U1JJo0gKy7NxG15adb8tGXyStQ6sQ0iaqBMVXDkyHNW7uiaMiaAh2FFA/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 17,
+    "i": 23,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\023.png",
+    "width": 469,
+    "height": 469,
+    "label": "section style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 宁波校友分会 联系人：郑宁",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxRMAkRPHGRRYA38Hb04iaB9mMYJDTG94VERWsgOI5FuCoa6ic4yibyvYQq9icezJaRrweY1sHNFoeUCdXfptBhgwZVqIgwIncw7pCY/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 18,
+    "i": 24,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\024.png",
+    "width": 785,
+    "height": 785,
+    "label": "ection style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 绍兴校友分会 联系人：方钱斌",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxSFcAkKL6miaQGicZuBr4O1sKRDm4sOQ4onorJlW104GbfRbONhFWGaGjh1m93ibsHMibUbj0nlBA3oyzNwjicv3tYBJPibkIcPNrQJc/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 19,
+    "i": 25,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\025.png",
+    "width": 781,
+    "height": 781,
+    "label": "tion style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 嘉兴校友分会 联系人：于晓海",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxQlQA4Z60Mjv3TPicAibZicoZJmg3ondYfiaOiaUH3eNqYPjRibJtthY1DcEoRmZVwDCD92Eg8ld13pdB0CyoUP3LVEFic7fbEB8a2TsY/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 20,
+    "i": 26,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\026.jpg",
+    "width": 694,
+    "height": 694,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 山东省 山东校友会 联系人：王希辉",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/tgjlS08aH3Weia1IicrQmqc25j8aSlyyE5vCC7OibDE08D7ick444ArVBictymtPwL71pYW2JCPicSe1B6KbSkWSI6xQ/640?wx_fmt=jpeg"
+  },
+  {
+    "no": 21,
+    "i": 27,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\027.jpg",
+    "width": 740,
+    "height": 740,
+    "label": ";user-select: auto;vertical-align: baseline;width: 100%;box-sizing: border-box;font-family: system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;max-width: 100% !important;\" data-aistatus=\"1\" /> 济南校友分会 联系人：皮永强",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/tgjlS08aH3Weia1IicrQmqc25j8aSlyyE5wK7IRYWCy7jNQqUXib7ibemTziatjNE1LbGI2RKTxfbIFQibyS5YDs9KnA/640?wx_fmt=jpeg"
+  },
+  {
+    "no": 22,
+    "i": 28,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\028.jpg",
+    "width": 823,
+    "height": 823,
+    "label": "l;user-select: auto;vertical-align: baseline;width: 100%;box-sizing: border-box;font-family: system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;max-width: 100% !important;\" data-aistatus=\"1\" /> 青岛校友分会 联系人：张丽",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/tgjlS08aH3Weia1IicrQmqc25j8aSlyyE5JdjIwPe17ko7BbnPNF5OveL7NA6V4X5w8vZ5Zec0hpR9KpR28v7DiaA/640?wx_fmt=jpeg"
+  },
+  {
+    "no": 23,
+    "i": 29,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\029.png",
+    "width": 430,
+    "height": 427,
+    "label": ";user-select: auto;vertical-align: baseline;width: 100%;box-sizing: border-box;font-family: system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;max-width: 100% !important;\" data-aistatus=\"1\" /> 淄博校友分会 联系人：牛鹏皓",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxS6wVXApNT4nhBStAcEhY8wZ0LoibaT4Djfw3t79QB5wHIHfhXqAOOltLpMNCX6AKOT7l6aqJ4XrNovWRicrBe7xnjr5gUic6GQVk/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 24,
+    "i": 30,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\030.png",
+    "width": 756,
+    "height": 756,
+    "label": "pan> 潍坊校友分会 联系人：赵建东",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxTKWic4klDMcH7EPGmonv9ia3DIfjC81o7iatdahQXPZ1N2TycUpdSslW4ic1zSZafibep0EicibUsZR645vZVLdvD4cSAmm8Vwmtyd4o/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 25,
+    "i": 31,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\031.png",
+    "width": 355,
+    "height": 347,
+    "label": "ion style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 沂蒙校友分会 联系人：孙士超",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxThfC7cKib6cSIexyMNaoSiaBYQBb3m83uxIv6zYD0j4GAuwTribbsdQjygWACfp2wWRFveMtiaiae8PghZpmaSLrWToKTOa04lmmG4/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 26,
+    "i": 32,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\032.png",
+    "width": 750,
+    "height": 750,
+    "label": "an> 烟威校友分会 联系人：张秀",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxQoAAibkPjEu6yxNDQeT7iaw5BXAgC0vqjjyezFVr1vbu9Q8UQgLyLVtvLnpcBQBaWqJicn1P6PSnMic6u4Pkgta6M2SAQSkuxWaWw/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 27,
+    "i": 33,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\033.png",
+    "width": 483,
+    "height": 486,
+    "label": "ection style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 滨州校友分会 联系人：辛曙明",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxQQR0Xq4l1RiaLxzlBurhtKcfpPeldYwAGJzOr99OK3Co6TsrbCqyRO0tX6vtpSLTonBgv2RRibHkAubkl75EKMG7Z1xlicsPXgXo/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 28,
+    "i": 34,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\034.jpg",
+    "width": 736,
+    "height": 720,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 江苏省 江苏校友会 联系人：李树彬",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/tgjlS08aH3Weia1IicrQmqc25j8aSlyyE51XGiaJ7syNRAwJeFic8LPvSpAf4zrbOlOvXdmc2axZqcN9icKSemrqBiag/640?wx_fmt=jpeg"
+  },
+  {
+    "no": 29,
+    "i": 35,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\035.jpg",
+    "width": 732,
+    "height": 713,
+    "label": "nodeleaf=\"\"> 南京校友分会 联系人：卢琳",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/L7h7rzDcRxRgR7VBCtskOhFP7gwksbbxz0grONwKOSWs4SicHzVN3XlY5NIhljtOQJgbpom669fIdlxQ1UmOMiadccx3pY19sdVA5x1DO3icoU/640?wx_fmt=jpeg&from=appmsg"
+  },
+  {
+    "no": 30,
+    "i": 36,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\036.png",
+    "width": 507,
+    "height": 507,
+    "label": "tion> 苏州校友分会 联系人：梁勇",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxQrKSAeony7OOREJDvlaPT3iauFOk01H0gaNnZQB5ULDOCVWWicvRXmUZWjAbs2hiaa2SM3icLlPYiaftXoXPqNXWID8bMteYQcHl8Q/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 31,
+    "i": 37,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\037.jpg",
+    "width": 672,
+    "height": 666,
+    "label": "ection style=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 南通校友分会 联系人：于海",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/tgjlS08aH3Weia1IicrQmqc25j8aSlyyE5h9MSt4XTQve7CSJiauxxal7U40f4R4icYbU3bR2URr1buAicMu2OltDEg/640?wx_fmt=jpeg"
+  },
+  {
+    "no": 32,
+    "i": 38,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\038.jpg",
+    "width": 855,
+    "height": 857,
+    "label": "\" nodeleaf=\"\"> 无锡校友分会 联系人：曹娟",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/tgjlS08aH3Weia1IicrQmqc25j8aSlyyE5NHctSSxl4nSic4tRicWwic4CgcndCDZUkhRib9c8ZicLJW0vodOiayyPWgIw/640?wx_fmt=jpeg"
+  },
+  {
+    "no": 33,
+    "i": 39,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\039.jpg",
+    "width": 744,
+    "height": 718,
+    "label": "\" nodeleaf=\"\"> 扬州校友分会 联系人：何红",
+    "src": "https://mmbiz.qpic.cn/mmbiz_jpg/tgjlS08aH3Weia1IicrQmqc25j8aSlyyE5F7M80V1c2vkM9vJ8OPIJbSTSUt94AZY2L2Y5qPmDoPkeC8QbUYfwIw/640?wx_fmt=jpeg"
+  },
+  {
+    "no": 34,
+    "i": 40,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\040.png",
+    "width": 421,
+    "height": 424,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 福建省 福建校友会 联系人：田永锋",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxTzGKHB6JVelK1NodT9AWm2uVT0iaPkx6Ie25ngDAqJbliawCfOkGBbiaTRGEDZmqWwqozf11KK2AIP3ZamyLicYFrvGkMib2WB4lec/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 35,
+    "i": 41,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\041.png",
+    "width": 421,
+    "height": 427,
+    "label": "pan> 福州校友分会 联系人：高娟",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxTXNgxd6MV9ibgsN5sVW2NaZETEAhT3QnvmS1FcFh5lUMwH2kxEibzTIcZZ53xqWkOmDI7YzDcFP0yWx0c2dAy2tanKic4aSiaUV4Q/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 36,
+    "i": 42,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\042.png",
+    "width": 510,
+    "height": 508,
+    "label": "厦门校友分会 联系人：张红红",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxT1G62sg7TMUYeOZXWaJ7TE40JEHe4OPrAAcPoNdgRbNSf4U8UR64J7qz5icyVGmxtHpicb8iazfGbLUdftL45Oam6oeVguRh0Xso/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 37,
+    "i": 43,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\043.png",
+    "width": 421,
+    "height": 429,
+    "label": "n> 泉州校友分会 联系人：雒昌飞",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxTrJVtxn3VWqibyvVzF4Gdb4Z7sdxLX7GBcEf7OVJv3om25Iktnicr9icK5jiamfkuq8fP0IAmImr9mzWibzeJ5kYFGGdF6O1AaVO34/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 38,
+    "i": 44,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\044.png",
+    "width": 514,
+    "height": 507,
+    "label": "e=\"width: 48.5%;box-sizing:border-box;max-width:48.5% !important;\" data-width=\"48.5%\"> 福州服装学院校友会 联系人：柯文婷",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxQ3ELOedpYe5987sw0EY7ia5JtIicvpeFaoBTEcqdDOBnibKOCK7xiaEfZ9vyenwiblOMVll8cicGx5Et2O7s65dTFWhSAUJd3a6ROlU/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 39,
+    "i": 45,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\045.png",
+    "width": 534,
+    "height": 534,
+    "label": "ction style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 陕西省 陕西校友会 联系人：秦天",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxS7iam0A3B9guQ2g7B8RGtSxkBXkC7FZ7UpPLnPusxpTW7TfTZIYI1t9iaV7knPlibIzlHYcCOtnlibzPwWHNmOdvnvFlTafCu6ooY/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 40,
+    "i": 46,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\046.png",
+    "width": 507,
+    "height": 502,
+    "label": "> 西安校友分会 联系人：史梦娜",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxRBsHIYuWHCPGDQxWt9aJACiaklScEXN2oaibSFM0czmAkVkTLhY4j3aMkMJzicd46MWSCQto8QgWO4I8IZicVDtuHJXLa2aibYINg0/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 41,
+    "i": 47,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\047.png",
+    "width": 430,
+    "height": 418,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 四川省 四川校友会 联系人：刘小绪",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxQF27Vf4RXcbNHjJnSReY8n3iausYj62RqW5sAscXn4ZD5FpBelEYp8BibY3CnHhGTgWTqMRy4v4U65C2s9KZ3dKBicdIkQCOgl9s/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 42,
+    "i": 48,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\048.png",
+    "width": 493,
+    "height": 499,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 河南省 河南校友会 联系人：朱沉浮",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxS5BY0UFPZaficYVO6vmuPc44KzQgH2bXtj7x1BmkIvulEl6Blibp3fcknPkH8XMH68NMmCV1Jjiafhu6uvsmY3KMSiap6g6tSib3v4/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 43,
+    "i": 49,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\049.png",
+    "width": 746,
+    "height": 746,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 辽宁省 辽宁校友会 联系人：王冠宇",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxSRBZcHSPOFuDlhBJbvjsarEUVAxiamiawQ8V8UYq0xHRNQI7iaZ8AyNV6sKP0hOe0cYBjl8UiaLJTAWwIrcUc3yJUIXDUTvhXzIdU/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 44,
+    "i": 50,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\050.png",
+    "width": 857,
+    "height": 857,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 湖北省 湖北校友会 联系人：沈小林",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxQN9cLo9F1iaQjgx9ej2DcujnqeaBicJ6LKB4w2eECTNLqW4j3ddLegE5icia5sgoBvkiaD3WpEFujOspQ9ajqGbbIfnGHJvWLYK7kY/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 45,
+    "i": 51,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\051.png",
+    "width": 303,
+    "height": 298,
+    "label": "style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 广西壮族自治区 广西校友会 联系人：冯道宁",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxSiaibJmSDB7hB21FaAVIZfT7jJV1siallkfL3Gb3d7HKicacTHTf7z0vvdXDrtm5Z6iaiazl1z5JaX3QsCghJeUUCx5Oz965JcscSNQ/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 46,
+    "i": 52,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\052.png",
+    "width": 812,
+    "height": 812,
+    "label": "n style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 宁夏回族自治区 宁夏校友会 联系人：郭海",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxSPyHl12IzbuYo0UQVoxl0Oib0WXv7Gbr0UmTiaCOnaZjrgSKvqoLGxYuyHUePQgoPL0ibg3zfTV3hpgja5n07ndcZr9WXCwuFZZc/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 47,
+    "i": 53,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\053.png",
+    "width": 741,
+    "height": 741,
+    "label": "ction style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 甘肃省 甘肃校友会 联系人：张成",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxRphFkbNXs0w3aN7Bz4yBQulxibRic5xwvlEonh1ibpN5g4ibLvdbOvzGWHRVnbjlJ1B5FJyRlF96enjDUYKI6NMicDkY9RfOXibqqt8/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 48,
+    "i": 54,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\054.png",
+    "width": 430,
+    "height": 430,
+    "label": "ction style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 青海省 青海校友会 联系人：盛楠",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxSEQRU76Lan7xQ6StSib2icUiaAuxe4CCNbhulzsjuFeH7iayoRp8atZ53OrNvZJnyo2Q1C7xowpumsH4tPmX2ZhZyprt7o5X4Jpfs/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 49,
+    "i": 55,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\055.png",
+    "width": 430,
+    "height": 427,
+    "label": "style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 新疆维吾尔自治区 新疆校友会 联系人：刘娴",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxRsw6xiaGQ3LRUYabGJAqfBHBm1Bdgb78a8ic6RpeXqOY57p5dqakicL100gaPR5ol4hh02TeiaOZ6QaOoFq4rvkvAHSeGx8S9uraI/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 50,
+    "i": 56,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\056.png",
+    "width": 511,
+    "height": 505,
+    "label": "tion style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 安徽省 安徽校友会 联系人：马文劲",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxQFY1s2DQECoLHnL6aO4CD1Chh0gHR0Lutp852WuocfeJJKa41ItTeK3zQOFv0sd5RJGZJQWutJZfmxVPTNNeDLlO9r8d18Sow/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 51,
+    "i": 57,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\057.png",
+    "width": 432,
+    "height": 421,
+    "label": "ction style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 山西省 山西校友会 联系人：韩娟",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxQ1C9r5wPR990zHibxMK87M9vlTAABZJgANmpDibZTPVxToEejmdPEsao5sIumKGeZtodG4Pn7BGNQEV2ZTsQhOL58zoHm1xkvZo/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 52,
+    "i": 58,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\058.png",
+    "width": 505,
+    "height": 508,
+    "label": "n style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 湖南省 湖南校友会（筹） 联系人：胡智华",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxSzNShIkEMKCaoC9aCn3gTmicOnoiajbLJyS4RicqjSsgthkKuiampGs7YULHhxcqwibED2GVAe1CshEKMVNpwPkBhw7rQOdPeibia6vY/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 53,
+    "i": 59,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\059.png",
+    "width": 469,
+    "height": 474,
+    "label": "style=\"background-color: #e8f8eb;padding: 15px 30px;box-sizing:border-box;\"> 内蒙古自治区 内蒙古校友会 联系人：张建华",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_png/L7h7rzDcRxTuy5CoksYgmXLttCunLWzcXveyibWK1ib3pm6qdXyyoqTVntaf8yK9YxgiakXjdgkUPGcxR9PYGBsHgK5v0K5icWGLTyj7vMKmnqw/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 54,
+    "i": 60,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\060.png",
+    "width": 465,
+    "height": 478,
+    "label": "ction> 行业校友会 法律校友会 联系人：徐新逸",
+    "src": "https://mmbiz.qpic.cn/mmbiz_png/L7h7rzDcRxTDL63zWe3WWLGsBNS7vomDyFpibOnWKBbPopZnoT19bmnibOdJiauCay8n1DicibNCSicibBia07qjPlHe6rv1sB4E7IyVrRg97bX68F4/640?wx_fmt=png&from=appmsg"
+  },
+  {
+    "no": 55,
+    "i": 61,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\061.jpg",
+    "width": 258,
+    "height": 258,
+    "label": "height: 2px;background-color: #ffffff;margin-left: 7px;box-sizing:border-box;\"> 西安工程大学校友会 联系方式 029-81369363",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/L7h7rzDcRxQ8ANlibPrlMr5P8C4nbDs8n7um7pdQDPruOQlvucDiaEdKkjvntJgGApgBYiay6zZOCMKuhRicdFmbxpiaJiaBevtVTYJBd48kPHz6Y/640?wx_fmt=jpeg&from=appmsg"
+  },
+  {
+    "no": 56,
+    "i": 64,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\064.jpg",
+    "width": 344,
+    "height": 344,
+    "label": "rd !important;font-size: 14px;letter-spacing: 1.5px;\"> 长按扫码关注",
+    "src": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/L7h7rzDcRxQtZoCAqOprEEBtLdJjxWZ4xJAXPsGodkricbic0Nf9tFRhjuDFtkPuHhMxLCWjDzxibhqWTCkQeWkf3eyuYEYYvdia08gfs8Kv4zo/640?wx_fmt=jpeg&from=appmsg"
+  },
+  {
+    "no": 57,
+    "i": 68,
+    "file": "D:\\1052-OS\\wechat_article_qr\\images\\068.png",
+    "width": 272,
+    "height": 272,
+    "label": "log_body\" tabindex=\"0\"> 取消 允许 取消 允许 × 分析",
+    "src": "http://mmbiz.qpic.cn/mmbiz_png/tgjlS08aH3VbceibBAiaxEnmu2sWMMPSSkYHSa4XUd8xQTa6aqcRIb0jbj3T6JdAmGibcN7dbbh4ZLqGsuRVsJrSQ/0?wx_fmt=png"
+  }
+]

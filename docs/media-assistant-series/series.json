@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "01-origin",
+    "title": "从一个会卡住的公众号下载器开始",
+    "digest": "媒讯助手不是从大屏开始的，而是从人工点击、采集卡住和断点续跑这些真实问题开始。",
+    "source": "source/01-origin.md"
+  },
+  {
+    "slug": "02-ranking-to-evidence",
+    "title": "热榜不是需求，评论才是",
+    "digest": "我们如何把公众号、微博、小红书、抖音、快手热榜变成采集触点，同时避免把流量误判成客户需求。",
+    "source": "source/02-ranking-to-evidence.md"
+  },
+  {
+    "slug": "03-spider-king",
+    "title": "说是八爪鱼，它最后长成了蜘蛛王",
+    "digest": "WHB 多平台雷达的视觉和架构演变：每条腿连接一个平台，每个节点代表一条可追踪采集线路。",
+    "source": "source/03-spider-king.md"
+  },
+  {
+    "slug": "04-breakpoints-and-replies",
+    "title": "采集最难的不是下载，是断点和回复链",
+    "digest": "评论采集会卡住、登录会失效、二级回复会丢。真正能复用的系统必须记录断点并恢复证据链。",
+    "source": "source/04-breakpoints-and-replies.md"
+  },
+  {
+    "slug": "05-mediacrawler",
+    "title": "MediaCrawler 接入四个平台的真实过程",
+    "digest": "从安装、登录、首样本到字段修复，记录微博、小红书、抖音、快手接入媒讯助手的完整路径。",
+    "source": "source/05-mediacrawler.md"
+  },
+  {
+    "slug": "06-quality-gates",
+    "title": "一份报告为什么必须经过九道验收门",
+    "digest": "样本多不代表报告完整。媒讯助手用平台覆盖、回复链、需求信号和审计流水线约束结论。",
+    "source": "source/06-quality-gates.md"
+  },
+  {
+    "slug": "07-demand-intelligence",
+    "title": "17029 条评论里，真正的需求只有 781 条",
+    "digest": "从评论噪声中识别价格、采购、流程、服务和安全信号，再形成客户阶段、画像与研发机会。",
+    "source": "source/07-demand-intelligence.md"
+  },
+  {
+    "slug": "08-cockpit",
+    "title": "驾驶舱不是大屏，是一套作业系统",
+    "digest": "媒讯助手驾驶舱如何连接雷达、任务、投递、审计、分析和报告，并用蜘蛛王状态表达进度。",
+    "source": "source/08-cockpit.md"
+  },
+  {
+    "slug": "09-deployment",
+    "title": "媒讯助手如何安装到其他电脑和云端",
+    "digest": "从本机迁移到其他电脑，需要打包前后端、数据目录、采集环境，并补上权限控制和审计日志。",
+    "source": "source/09-deployment.md"
+  }
+]
+

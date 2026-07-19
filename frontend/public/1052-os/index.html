@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1052 OS · 工程人的智库</title>
+    <meta
+      name="description"
+      content="1052 OS 是工程人的个人数字工作台，集中展示项目经历、知识库、AI Agent 工作流和个人服务入口。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="os-shell" data-launched="false">
+      <section class="boot-screen" id="bootScreen" aria-label="1052 OS 启动页">
+        <div class="terminal-card" role="button" tabindex="0" aria-label="进入 1052 OS 桌面">
+          <div class="terminal-bar" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="terminal-lines" aria-hidden="true">
+            <p><b>$</b> whoami</p>
+            <p>&gt; 吴华兵 / 工程人的智库</p>
+            <p><b>$</b> open ./about.md</p>
+            <p>&gt; 工程管理 · 数字化交付 · AI Agent 工作流</p>
+            <p><b>$</b> run 1052-os</p>
+            <p><mark>&gt; 1 人 + AI = 一个可持续工作小队</mark></p>
+          </div>
+          <div class="boot-progress" aria-hidden="true"><i></i></div>
+        </div>
+        <button class="launch-button" id="launchButton">进入桌面</button>
+      </section>
+
+      <section class="desktop" id="desktop" aria-label="1052 OS 桌面">
+        <div class="wallpaper" aria-hidden="true"></div>
+        <div class="desktop-grid" id="desktopGrid" aria-label="桌面入口"></div>
+        <div class="window-layer" id="windowLayer" aria-live="polite"></div>
+
+        <nav class="taskbar" aria-label="任务栏">
+          <button class="start-button" id="startButton" aria-label="开始菜单">
+            <span></span><span></span><span></span><span></span>
+          </button>
+          <button class="task-button" data-open="about">关于</button>
+          <button class="task-button" data-open="works">项目</button>
+          <button class="task-button" data-open="knowledge">知识库</button>
+          <time id="clock" aria-label="当前时间"></time>
+        </nav>
+
+        <aside class="start-menu" id="startMenu" aria-label="开始菜单">
+          <div class="start-search">常用入口</div>
+          <div class="start-panel">
+            <button data-open="about">个人主页</button>
+            <button data-open="agent">AI Agent 工作台</button>
+            <button data-open="works">项目案例</button>
+            <button data-open="knowledge">知识库</button>
+            <button data-open="github">GitHub</button>
+            <button data-open="contact">联系</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

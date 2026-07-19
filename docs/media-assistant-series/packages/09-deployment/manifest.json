@@ -1,0 +1,11 @@
+{
+  "title": "媒讯助手如何安装到其他电脑和云端",
+  "digest": "从本机迁移到其他电脑，需要打包前后端、数据目录、采集环境，并补上权限控制和审计日志。",
+  "author": "WHB",
+  "cover_image": "cover.png",
+  "outputs": {
+    "wechat": {
+      "html": "wechat.html"
+    }
+  }
+}

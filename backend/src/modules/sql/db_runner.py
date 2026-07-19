@@ -1,0 +1,176 @@
+"""Unified database query runner for Oracle and Hive.
+
+MySQL and SQLite are now handled by Node.js native drivers.
+This script only handles Oracle and Hive connections.
+
+Usage: uv run db_runner.py
+Input:  JSON via stdin
+Output: JSON via stdout
+"""
+
+import json
+import os
+import sys
+
+_oracle_thick_initialized = False
+
+
+def _init_oracle_client(oracledb_mod):
+    """根据环境变量初始化 Oracle Client，支持降级到 thin 模式。"""
+    global _oracle_thick_initialized
+    if _oracle_thick_initialized:
+        return
+
+    oracle_client_path = os.environ.get('ORACLE_CLIENT_PATH', '')
+    if oracle_client_path:
+        oracledb_mod.init_oracle_client(lib_dir=oracle_client_path)
+    else:
+        try:
+            oracledb_mod.init_oracle_client()
+        except Exception:
+            pass  # thin mode
+
+    _oracle_thick_initialized = True
+
+
+def connect_oracle(cfg):
+    import oracledb
+    _init_oracle_client(oracledb)
+    host = cfg.get('host', '127.0.0.1')
+    port = int(cfg.get('port', 1521))
+    database = cfg.get('database', '')
+    user = cfg.get('user', '')
+    password = cfg.get('password', '')
+    dsn = f'{host}:{port}/{database}' if database else f'{host}:{port}'
+    conn = oracledb.connect(user=user, password=password, dsn=dsn)
+    conn.default_fetch_lobs = False
+    return conn
+
+
+def connect_hive(cfg):
+    from pyhive import hive
+    user = cfg.get('user', '')
+    password = cfg.get('password', '')
+    if user and password:
+        return hive.Connection(
+            host=cfg.get('host', '127.0.0.1'),
+            port=int(cfg.get('port', 10000)),
+            username=user,
+            password=password,
+            database=cfg.get('database', 'default'),
+            auth='CUSTOM',
+        )
+    return hive.Connection(
+        host=cfg.get('host', '127.0.0.1'),
+        port=int(cfg.get('port', 10000)),
+        username=user,
+        database=cfg.get('database', 'default'),
+        auth='NOSASL',
+    )
+
+
+CONNECTORS = {
+    'oracle': connect_oracle,
+    'hive': connect_hive,
+}
+
+
+def do_test(cfg):
+    db_type = cfg.get('type', '')
+    connector = CONNECTORS.get(db_type)
+    if not connector:
+        raise ValueError(f'Unsupported database type: {db_type}')
+    conn = connector(cfg)
+    try:
+        cursor = conn.cursor()
+        test_sql = 'SELECT 1 FROM DUAL' if db_type == 'oracle' else 'SELECT 1'
+        cursor.execute(test_sql)
+        cursor.fetchall()
+    finally:
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+def do_query(cfg, sql, limit):
+    db_type = cfg.get('type', '')
+    connector = CONNECTORS.get(db_type)
+    if not connector:
+        raise ValueError(f'Unsupported database type: {db_type}')
+    conn = connector(cfg)
+    try:
+        cursor = conn.cursor()
+        cursor.execute(sql)
+
+        # DML (INSERT/UPDATE/DELETE) - no result set
+        if cursor.description is None:
+            affected = cursor.rowcount
+            conn.commit()
+            return {
+                'columns': ['affectedRows'],
+                'rows': [{'affectedRows': affected}],
+                'rowCount': 1,
+                'truncated': False,
+            }
+
+        if db_type == 'oracle':
+            columns = [desc[0].lower() for desc in cursor.description] if cursor.description else []
+            rows_raw = cursor.fetchmany(limit + 1)
+            rows = [dict(zip(columns, row)) for row in rows_raw]
+        elif db_type == 'hive':
+            columns = [desc[0].split('.')[-1] for desc in cursor.description] if cursor.description else []
+            rows_raw = cursor.fetchmany(limit + 1)
+            rows = [dict(zip(columns, row)) for row in rows_raw]
+        else:
+            columns = []
+            rows = []
+
+        truncated = len(rows) > limit
+        if truncated:
+            rows = rows[:limit]
+
+        return {
+            'columns': columns,
+            'rows': rows,
+            'rowCount': len(rows),
+            'truncated': truncated,
+        }
+    finally:
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+def main():
+    try:
+        raw = sys.stdin.read()
+        params = json.loads(raw)
+    except Exception as e:
+        print(json.dumps({'error': f'Invalid input: {e}'}))
+        sys.exit(1)
+
+    action = params.get('action', '')
+    cfg = params.get('config', {})
+
+    try:
+        if action == 'test':
+            do_test(cfg)
+            print(json.dumps({'ok': True}))
+        elif action == 'query':
+            sql = params.get('sql', '')
+            limit = int(params.get('limit', 100))
+            if not sql.strip():
+                raise ValueError('SQL is required')
+            result = do_query(cfg, sql, limit)
+            print(json.dumps(result, default=str))
+        else:
+            raise ValueError(f'Unknown action: {action}')
+    except Exception as e:
+        print(json.dumps({'error': str(e)}))
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()

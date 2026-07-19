@@ -1,0 +1,3 @@
+platform,rankingSource,rank,heatScore,publishedAt,title,url,snippet,keyword,engine
+weibo,微博热搜,1,1280万,2026-07-11,示例微博热帖,https://weibo.com/example/post,榜单候选示例,热榜采样,weibo-hot-ranking
+wechat,新榜热文榜,3,10w+,2026-07-11,示例公众号爆文,https://mp.weixin.qq.com/s/example,榜单候选示例,公众号热文,newrank-ranking

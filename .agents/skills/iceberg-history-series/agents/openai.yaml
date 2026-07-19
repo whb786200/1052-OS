@@ -1,0 +1,4 @@
+interface:
+  display_name: "Iceberg History Series"
+  short_description: "Continue and manage historical iceberg visual series workspaces."
+  default_prompt: "Use this skill to inventory, continue, and standardize a historical iceberg image series workspace."

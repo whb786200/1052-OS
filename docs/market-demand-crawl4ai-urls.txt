@@ -1,0 +1,3 @@
+# Put one public HTTP(S) URL per line.
+# Do not put login URLs, cookies, private hosts, or platform session URLs here.
+https://example.com

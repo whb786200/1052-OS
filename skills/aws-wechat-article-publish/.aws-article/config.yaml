@@ -1,0 +1,7 @@
+# AWS WeChat Article Publish - 配置文件
+
+wechat_accounts: 1
+wechat_1_name: "工程人的智库"
+default_author: "工程数字化老兵"
+publish_method: draft
+wechat_api_base: "http://119.29.168.239:8898/wxapi"

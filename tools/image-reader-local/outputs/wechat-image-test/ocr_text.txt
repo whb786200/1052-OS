@@ -1,0 +1,20 @@
+/Users/go
+Status Health 94 MacBook Pr0·AppleM5Pr0,16GPU·24.0 GB/926.3 GB
+八_八
+=-=
+mm
+CPU  Memory
+Total 13.0% Used 62.7%
+Core6 36.4% Free 37.3%
+Core11 33.3% Swap 49.2%
+Core12 30.0% Total 15.0GB/24.0GB
+Load 1.25/2.35/2.61,15cores Avail 9.0GB
+m Disk Power
+INTR 136G used,790 Level 100.0%
+Total 926G·APFS Health 100%
+Read 00□00 0.0MB/S Discharging ·10:43
+Write 0.1MB/s Healthy·12 cycles·Battery 30.2°C
+米Processes  Network
+WindowServer 13.7% Down 0MB/S
+ghostty 0□000 5.7% Up 0MB/S
+Google 00000 3.9% Pr0XyHTTPS·192.168.110.84

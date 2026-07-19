@@ -1,0 +1,29 @@
+timestamp,url_hash,url,title,status,note
+2026-05-17T20:32:12.753969,4c9b95473031,https://mp.weixin.qq.com/s/CU0Mx8VXQY9LXf3hZ3qKOA,,success,[202605172032].md (111 chars)
+2026-05-23T10:08:27.485762,aPu59MxnKFF7,https://mp.weixin.qq.com/s/aPu59MxnKFF76CY5zNTj9w,AI+中式养生短视频,enriched,Enhanced stub with full article content via web_fetch (from 194->873 chars)
+2026-05-23T10:08:27.485998,GQluUPa53xqP,https://mp.weixin.qq.com/s/GQluUPa53xqPgnQVVs0a8A,土木AI工具19款,skip,URL maps to 砼心砼行 file; already has rich content (656 chars); URL conflict with 甘师AIGC file
+2026-05-23T10:08:27.486007,W8pcKLrzlYn,https://mp.weixin.qq.com/s/W8-pcKLrzlYn6vJZ8VTakw,刘雨虹-写作平台,url_mismatch,"Fetched content is quantum位 SkyReels article, does NOT match file title. URL mapping error in harvest."
+2026-05-23T10:08:27.486014,YInppwOrkwZ,https://mp.weixin.qq.com/s/YInppwOrkwZrxnGxhSMcwA,林南芳-ai好记,url_mismatch,"Fetched content is 益华ERP 95 tools article, does NOT match file title. URL mapping error in harvest."
+2026-05-23T10:08:27.486020,J5KaVMTPRBT,https://mp.weixin.qq.com/s/J5KaVMTPRBTFIrzZzS7s6w,临界AI-MovieFlowAI,url_mismatch,"Fetched content is Video2X article (归风巷口), does NOT match file title. URL mapping error."
+2026-05-23T10:08:27.486026,ohl6HMlxyWw,https://mp.weixin.qq.com/s/ohl6HMlxyWwor4oqWA9aig,文学投稿汇-5家公众号,url_mismatch,"Fetched content is SkyReels-V3 article (新智元), does NOT match file title. URL mapping error."
+2026-05-23T10:08:27.486033,oQJQf7wuyhr,https://mp.weixin.qq.com/s/oQJQf7wuyhr2dlMTYySQuA,馨欣然-视频剪辑接单,failed,WeChat returned 参数错误; article not accessible externally
+2026-05-23T10:08:27.486041,P7WYlbIpCZh,https://mp.weixin.qq.com/s/P7WYlbIpCZh0O4ZvgTRYTw,每日AIGC-AI自制动漫,url_conflict,URL duplicates with SUAPP文件; both files share same WeChat URL
+2026-05-30T11:40:00,aihot2026virc,https://finance.sina.com.cn/cj/2026-05-07/doc-inhwzrtr5282684.shtml,AIHOT热点监控系统,ok,20260530-数字生命卡兹克-AIHOT热点监控系统.md (3240 chars) web_fetch自动收割
+2026-05-30T11:40:00,kmxt2026ai13,https://knowmax.ai/blog/ai-knowledge-management-tools/,AI知识管理工具Top13,ok,20260530-Knowmax-AI知识管理工具Top13.md (4850 chars) web_fetch自动收割
+2026-05-30T11:40:00,ghawesome26,https://github.com/caramaschiHG/awesome-ai-agents-2026,AwesomeAI代理2026全景,ok,20260530-GitHub-AwesomeAI代理2026全景.md (8200 chars) web_fetch自动收割
+2026-05-30T11:40:00,163kazix2026,https://www.163.com/dy/media/T1677946819646.html,数字生命卡兹克主页,skip,作者主页非单篇文章;仅提取到文章标题索引;无正文内容
+2026-05-30T11:40:00,tdpmworkflow,https://thedigitalprojectmanager.com/tools/best-ai-workflow-tools/,AI工作流工具14款,failed,Cloudflare人机验证拦截;无法获取内容
+2026-06-06T10:01:00,seedance26guide,https://seedance2api.com/zh-CN/guides/ai-video-generation/,AI视频生成完全指南2026,ok,20260606-Seedance2API-AI视频生成完全指南2026.md web_fetch收割
+2026-06-06T10:01:00,nxcodeobs26,https://www.nxcode.io/zh/resources/news/obsidian-ai-second-brain-complete-guide-2026,Obsidian AI第二大脑指南2026,ok,20260606-NxCode-Obsidian-AI第二大脑完整指南2026.md web_fetch收割
+2026-06-06T10:01:00,xyobscc26,https://blog.xiaohuangyu.space/p/obsidian-claude-code-ai-second-brain-guide/,Obsidian+ClaudeCode实战,ok,20260606-xiaohuangyu-Obsidian-ClaudeCode-AI第二大脑实战.md web_fetch收割
+2026-06-06T10:01:00,cnbprompt26,https://www.cnblogs.com/Liuq-24/p/20238197,2026提示词工程完全指南,ok,20260606-cnblogs-2026提示词工程完全指南.md web_fetch收割
+2026-06-06T10:01:00,jjobs26,https://juejin.cn/post/7631153352415871003,Obsidian+AI打造第二大脑,ok,20260606-juejin-Obsidian-AI打造第二大脑实战.md web_fetch收割
+2026-06-13T09:51:00,buaa26wujie,https://finance.sina.com.cn/tech/roll/2026-06-12/doc-iniceccp0196871.shtml,智源大会悟界大模型+FlagOS2.1,ok,20260613-智源大会-悟界大模型与FlagOS2.1.md web_fetch收割
+2026-06-13T09:51:00,aibotgo26brain,https://aibotgo.net/blog/ai-second-brain-knowledge-2026/,AI第二大脑构建指南2026,ok,20260613-AIBotGo-AI第二大脑构建指南2026.md web_fetch收割
+2026-06-13T09:51:00,gcshuzi26,https://news.qq.com/rain/a/20260603A09CMM00,2026工程数智大会AI建筑,ok,20260613-2026工程数智大会-AI建筑黑科技.md web_fetch收割
+2026-06-13T09:51:00,baiduagent26,https://developer.baidu.com/article/detail.html?id=7002573,AI Agent技术演进六大趋势2026,ok,20260613-百度开发者-AI Agent技术演进六大趋势2026.md web_fetch收割
+2026-07-04T09:11:00,63cb2538885c,https://www.sohu.com/a/1044027342_584838,2026年6月AI产品创新与商业简报,ok,20260704-搜狐科技-2026年6月AI产品创新与商业简报.md web_fetch收割
+2026-07-04T09:11:00,bed18557e639,https://cloud.tencent.com/developer/article/2654878,2026RAG全景从大模型到Agent记忆中枢,ok,20260704-腾讯云-2026RAG全景从大模型到Agent记忆中枢.md web_fetch收割
+2026-07-04T09:11:00,65ba8f3f9a2a,https://www.sohu.com/a/1037009022_121123989,2026年12款AI视频工具全面对比,ok,20260704-搜狐科技-2026年12款AI视频工具全面对比.md web_fetch收割
+2026-07-04T09:11:00,8f7a1ed09dbd,https://www.news.cn/digital/20260604/9fd417bba7c74406afe49035bc5700e9/c.html,建筑业智能建造加速落地AI驱动创新,ok,20260704-新华网-建筑业智能建造加速落地AI驱动创新.md web_fetch收割
+2026-07-04T09:11:00,1d011f1f1097,http://www.rhkb.cn/news/721854,RAG知识库核心痛点排查与高级检索,failed,fetch failed - rhkb.cn连接超时
